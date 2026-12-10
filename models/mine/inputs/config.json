@@ -1,0 +1,48 @@
+{
+  "alphas": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "supply_temperatures_c": [
+    28,
+    30,
+    35,
+    40
+  ],
+  "slope_degrees": [
+    5,
+    10,
+    15
+  ],
+  "hours": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    16,
+    20,
+    24,
+    32,
+    48
+  ],
+  "grid_cap_mw": 60,
+  "pv_density_mwp_ha": 0.5,
+  "battery_power_per_peak_it": 1,
+  "battery_roundtrip_efficiency": 0.85,
+  "weather_year": 2025,
+  "resolution_m": 30,
+  "fan_fraction": 0.03,
+  "carnot_efficiency": 0.45,
+  "aux_constant": 0.0013185514491051821,
+  "aux_cold_slope": 7.264948765491614e-05,
+  "aux_cold_threshold": -3.2801232585200553,
+  "it_mean": 0.5959856283987441,
+  "scope": "1104 primary; 419 mixed supplementary; annual green fraction, no grid charging; cyclic greedy solar-first dispatch; grid imports available up to 60 MW at each site",
+  "n_weather_grids": 445
+}

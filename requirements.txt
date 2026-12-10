@@ -1,0 +1,8 @@
+numpy>=1.26,<3
+pandas>=2.2,<4
+pyarrow>=17
+numba>=0.60
+psutil>=5.9
+pyproj>=3.6
+shapely>=2.0
+matplotlib>=3.8

@@ -1,0 +1,66 @@
+{
+  "UK-GLA": {
+    "country": "United Kingdom",
+    "commodity_group": "煤炭",
+    "candidate_pv_ha": 22.0,
+    "water_body_ha": 0.0,
+    "peering_km": 6.5,
+    "working_depth_m": 85.0
+  },
+  "CN-LNC": {
+    "country": "China",
+    "commodity_group": "煤炭",
+    "candidate_pv_ha": 31.03,
+    "water_body_ha": 0.01,
+    "peering_km": 84.13,
+    "working_depth_m": 480.0
+  },
+  "PL-KWK": {
+    "country": "Poland",
+    "commodity_group": "煤炭",
+    "candidate_pv_ha": 67.36,
+    "water_body_ha": 0.99,
+    "peering_km": 25.31,
+    "working_depth_m": 620.0
+  },
+  "US-LIM": {
+    "country": "United States",
+    "commodity_group": "碳酸盐岩与工业矿物",
+    "candidate_pv_ha": 36.22,
+    "water_body_ha": 14.36,
+    "peering_km": 78.54,
+    "working_depth_m": 110.0
+  },
+  "US-MET": {
+    "country": "United States",
+    "commodity_group": "金属矿",
+    "candidate_pv_ha": 2917.21,
+    "water_body_ha": 79.43,
+    "peering_km": 21.12,
+    "working_depth_m": 340.0
+  },
+  "ES-NIC": {
+    "country": "Spain",
+    "commodity_group": "金属矿",
+    "candidate_pv_ha": 162.9,
+    "water_body_ha": 20.36,
+    "peering_km": 57.74,
+    "working_depth_m": 280.0
+  },
+  "AU-COL": {
+    "country": "Australia",
+    "commodity_group": "煤炭",
+    "candidate_pv_ha": 126.88,
+    "water_body_ha": 224.39,
+    "peering_km": 19.5,
+    "working_depth_m": 240.0
+  },
+  "BR-PIT": {
+    "country": "Brazil",
+    "commodity_group": "金属矿",
+    "candidate_pv_ha": 1022.25,
+    "water_body_ha": 184.32,
+    "peering_km": 28.58,
+    "working_depth_m": 95.0
+  }
+}

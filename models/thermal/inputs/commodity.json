@@ -1,0 +1,70 @@
+{
+  "碳酸盐岩与工业矿物": {
+    "m3_vent_dehum_aux_mw_per_mw_it": [
+      0.016,
+      0.026,
+      0.04
+    ],
+    "m2_hex_intake_capex_usd_kw_it": [
+      140.0,
+      210.0,
+      310.0
+    ],
+    "water_treatment_usd_m3": [
+      0.05,
+      0.1,
+      0.2
+    ]
+  },
+  "金属矿": {
+    "m3_vent_dehum_aux_mw_per_mw_it": [
+      0.028,
+      0.045,
+      0.07
+    ],
+    "m2_hex_intake_capex_usd_kw_it": [
+      220.0,
+      340.0,
+      520.0
+    ],
+    "water_treatment_usd_m3": [
+      0.35,
+      0.75,
+      1.4
+    ]
+  },
+  "煤炭": {
+    "m3_vent_dehum_aux_mw_per_mw_it": [
+      0.052,
+      0.082,
+      0.12
+    ],
+    "m2_hex_intake_capex_usd_kw_it": [
+      180.0,
+      280.0,
+      420.0
+    ],
+    "water_treatment_usd_m3": [
+      0.2,
+      0.42,
+      0.75
+    ]
+  },
+  "未知待查": {
+    "m3_vent_dehum_aux_mw_per_mw_it": [
+      0.032,
+      0.055,
+      0.085
+    ],
+    "m2_hex_intake_capex_usd_kw_it": [
+      190.0,
+      300.0,
+      450.0
+    ],
+    "water_treatment_usd_m3": [
+      0.25,
+      0.55,
+      1.0
+    ]
+  }
+}
