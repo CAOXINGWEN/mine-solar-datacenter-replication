@@ -7,3 +7,5 @@ __pycache__/
 **/logs/
 **/qa/
 outputs/
+external/
+.ruff_cache/

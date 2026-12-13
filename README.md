@@ -1,51 +1,63 @@
-# Solar and storage at former mine sites
+# Solar and storage at former mines for data centres
 
-Reproducible Python and C models, prepared inputs and numerical reference tables for the global former-mine data-centre study. Calculations cover mine screening, photovoltaic and battery dispatch, retired coal-plant comparisons, heat rejection, lake water balances, land, costs and carbon. Model outputs are written locally.
+**Gold v2** is the default calculation. This repository contains Python and C source, hourly forcing, derived site measurements, numerical reference tables and plotting code. The pipeline runs locally without a network connection after dependency installation.
 
-## Quick start
+## Run the analysis
 
-Use Linux or WSL, Python 3.12 and a C compiler available as `cc`. The default calculations run offline. From the repository root:
+Use 64-bit Linux or WSL, Python 3.12 and GCC with OpenMP SIMD support. The tested library versions are recorded in [environment.json](environment.json). From the repository root run the following commands.
 
-```sh
-python3 -m venv .venv
-. .venv/bin/activate
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
 python -m pip install -r requirements.txt
 python reproduce.py check
+python reproduce.py figures
+python reproduce.py all --workers 4
 ```
 
-The quick check verifies SHA-256 hashes, recreates the site screen and economic/environmental aggregates, compiles the C dispatch kernel and solves one real weather grid from hourly data. To recalculate the two-year interconnection and fixed O&M comparisons at all 38 qualifying sites, run `python reproduce.py queue`.
+The quick check verifies the file manifest, rebuilds the site screen, compiles the dispatch kernel, compares 35 designs with a separate hourly state-of-charge solver and checks the reference ledgers. The figures command rebuilds 5 main, 10 Extended Data and 7 Supplementary figures in PDF, PNG and SVG using the numerical snapshot.
 
-## Full run
+The full command recomputes the power, thermal, cost, water, land and carbon results from prepared inputs, runs the comparisons, writes the 16 supplementary source tables and generates all plots from the new run. `./run_all.sh --workers 4` is equivalent. Allow several GB of free disk space. Each model process has an 8 GiB virtual memory ceiling. The default is four workers with single-threaded numerical libraries. The permitted range is one to eight.
 
-```sh
-python reproduce.py all
-```
-
-The full run includes these stages. An individual stage can be selected as an argument to `reproduce.py`.
-
-| Stage | Computation | Principal output |
+| Command after `python reproduce.py` | Purpose | Output |
 | --- | --- | --- |
-| `screen` | Filter the linked site evidence by network/power distances, closure evidence and active-mine proximity. Reconcile slope-specific areas with the grid inputs. | `outputs/screening.json` |
-| `mine` | Solve all sites for 5 on-site targets, 4 supply temperatures and 3 slope limits, for fixed 8 h and variable storage. Compute factorial contributions and a separate coal footprint comparator. | `models/mine/results/global_site_scenarios.parquet`, `experiment_summary_60.csv` |
-| `coal` | Solve the coal parcels and the matched mine comparator across common access, land and connection cases. Run after `mine`. | `models/coal/results/coal_mine_joint60_site_results.parquet` |
-| `thermal` | Recalculate 19-year lake and underground heat balances, temperature/target comparisons, 210/837-point refinement, cooling controls and redundancy. | `models/mine/results/thermal_lake_160.csv`, `models/mine/qa/thermal90_pv_grid_refinement.csv`, `models/thermal/results/route1_thermal_redundancy_audit.csv` |
-| `hydrology` | Recalculate station-based precipitation scenarios with independently reset and continuous 2005–2023 water balances. | `models/thermal/results/s4_lake_dry_med_wet_m2_vs_m1_cost.csv` |
-| `queue` | Reoptimise mine and comparator design costs and condition the waiting-time benefit on the high-voltage distance. | `outputs/interconnection_reoptimized.csv` |
-| `impact` | Aggregate site-level land, capacity and 25-year carbon and tabulate each interconnection assumption. | `outputs/impacts.json`, `outputs/interconnection_summary.csv` |
+| `screen` | Rebuild inventory, corridor and protected-area screens | `outputs/screening.json`, `outputs/gold/wp1_*` |
+| `check` | Validate the inputs, scenario totals, dispatch and carbon accounting | `outputs/gold/scalar_hourly_replay_check.csv` |
+| `compute` | Run and validate all numerical experiments without rendering | `outputs/gold/` |
+| `tables` | Refresh tables and the consistency report after computation | `outputs/gold/tables_v2/S1.csv` through `S16.csv` |
+| `verify` | Recheck a completed run against the packaged tables | `outputs/gold/consistency_audit.md` and `master_numbers.json` |
+| `figures` | Draw using `reference/gold/` | `outputs/figures/` |
+| `figures --from-run` | Draw using the completed local calculation | `outputs/figures/` |
+| `figures --from-run --model-series` | Compare selected Extended Data panels against hourly output and measured parcel areas | `outputs/figures_model_series/` |
+| `all` | Run the complete sequence | `outputs/gold/` and `outputs/figures/` |
 
-The code uses up to three workers in each scenario pool. Use the same Python environment for all stages. A full run requires several GB of free disk space. Calculation checkpoints in the model cache/results directories are reusable for identical inputs. For sensitivity experiments with different inputs or altered equations, start a new checkout to avoid mixing checkpoints.
+## Numerical checks
 
-## Verification and data
+The default [configuration](gold/config_gold_v2.yaml) uses the expanded power and peering corridor, 30 m terrain, a 15° slope limit, direct protected-area clipping, an equal 0.65 land packing fraction, a 60 MW grid import limit, 35 °C coolant supply, a 6 K cooling transition, a 70% annual on-site electricity target, 837 PV ratios and 12 storage durations from 0 to 48 hours. The wider grid contains 5 electricity shares × 4 temperatures × 3 slope limits. Eight-hour storage is a sensitivity case.
 
-The full run compares ten freshly calculated tables against archived numerical results by scenario or site, with checks for grid and land limits, cost ordering and conservation. `outputs/full_verification.json` records matched row counts. The prepared inputs start at site evidence and hourly model forcing. The full imagery mosaics, primary registries and commercial source products are obtained from their providers. Field provenance and upstream retrieval routes are in [SOURCES.md](SOURCES.md). The geospatial example reruns the original Horn-slope method against public 30 m DEM tiles for a supplied footprint.
+| Population | Sites | IT capacity | Avoided greenfield area | Annual net abatement |
+| --- | ---: | ---: | ---: | ---: |
+| Isolated mine candidates | 1,104 | | | |
+| Positive physical designs | 951 | 5.007 GW | 377.5 km² | |
+| Competitive designs at the cost optimum | 84 | 2.413 GW | 163.4 km² | |
+| Physical designs with IT nameplate at most 60 MW | 930 | 3.478 GW | 253.1 km² | 3.625 MtCO₂e |
+| Competitive designs with IT nameplate at most 60 MW | 68 | 1.239 GW | 88.0 km² | 1.307 MtCO₂e |
 
-- [Data guide](DATA.md)
-- [Input and reference checksums](checksums.sha256)
-- [Tabular diagnostics for 5 main, 10 extended and 6 supplementary displays](data/display_data_index.csv)
-- [Software versions used for verification](environment.json)
+Land is measured against an equal-size greenfield solar and storage campus. Net abatement uses the grid-only comparator over 25 years with 0.5% annual PV degradation and 3% annual grid decarbonisation. The model keeps operational abatement and land carbon separate. The 419 mixed complexes and 703 retired coal sites have separate ledgers. Of the coal sites, 671 pass the primary corridor.
 
-To generate five diagnostic plots directly from the tabular data, run `python analysis/plot_results.py`. The files are written to `outputs/plots/`. To verify a native-resolution terrain example, run `python analysis/terrain_from_geometry.py` with network access. An alternative GeoJSON input can use the same schema as `data/screening/terrain_example.geojson`.
+## Find the code and data
+
+- [Data dictionary and result keys](DATA.md) describes the analysis unit, scenario keys and validation tolerances.
+- [Figure index](data/gold/display_data_index.csv) maps each display to a script, a numerical snapshot and the corresponding recalculated inputs.
+- [Input provenance](SOURCES.md) lists upstream data, access conditions and the optional [spatial preprocessing workflow](UPSTREAM.md).
+- [Supplementary table code](gold/tables.py) writes machine-readable source values. [Additional calculations](gold/supplement.py) generate the structural comparisons and the cross-table ledger. S14 records reference keys and model metrics. Narrative comparisons remain outside the repository.
+
+The plotting scripts preserve the supplied design, including fixed schematic artwork, panel labels, case-study annotations and display series. Extended Data 1c scales the combined coal parcel area by 0.65 for the displayed yard proxy. Extended Data 1d and 2a use archived display points. The `--model-series` option substitutes measured yard parcels, the directly integrated 2023 PUE series and the underlying land-class measurements in those panels. These display choices do not enter the capacity, cost or emissions calculations. Font metrics can vary with the rendering platform.
+
+## Version scope
+
+All current commands use `gold/` and `reference/gold/`. The earlier pipeline is isolated behind `python legacy.py`. Its historical outputs, `data/economics/` and `data/display_data_index.csv` belong to the preceding baseline. The [prior revision](https://github.com/CAOXINGWEN/mine-solar-datacenter-replication/tree/540ea13c843505099d61f1b74c23e4a8bafe478c) retains its documentation.
 
 ## 中文使用说明
 
-先运行 `python reproduce.py check` 核对数据、样本站点的逐时调度和主要结果，再运行 `python reproduce.py all` 完成全场址重算。站点表包含 1,104 处无在产干扰矿区和 419 处混合矿区。减排统计分别给出全部经济可行场址，以及通过单站 60 MW 纯电网对照条件的子集。图表索引中的 M、E、S 分别对应主图、扩展数据图和补充图。原始影像、第三方登记档案的获取方式及数据使用条件见 SOURCES.md。
+安装依赖后运行 `python reproduce.py check` 可快速核对基准结果。`python reproduce.py figures` 直接使用随库提供的数值表生成 22 幅图。`python reproduce.py all --workers 4` 从已处理的输入重新计算，输出至 `outputs/gold/` 和 `outputs/figures/`。补充表的源数据位于 `outputs/gold/tables_v2/`。保护地原始数据按许可由使用者自行获取，默认计算使用已汇总到地块的面积数据。

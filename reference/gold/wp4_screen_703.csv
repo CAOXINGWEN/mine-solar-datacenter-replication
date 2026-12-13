@@ -1,0 +1,704 @@
+site_id,plant_name,country,retired_mw,ghi_kwh_m2_day,expanded_power_km,compute_peering_km,substation_km,Exp+DC,Sub+DC,parcel_evidence
+L100000100006,Liddell power station,Australia,2000.0,4.932720703125,0.0,63.07248404606859,0.3407193723961199,True,True,powerplant_polygon_proxy
+L100000100008,Munmorah power station,Australia,600.0,4.64856005859375,0.0,16.51968573214205,0.343379894043619,True,True,powerplant_polygon_proxy
+L100000100009,Redbank power station,Australia,151.0,4.76495947265625,0.0,44.12003578306513,23.38982727803147,True,True,powerplant_polygon_proxy
+L100000100011,Wallerawang power station,Australia,1000.0,4.644720703125,0.0,68.70303086866768,0.527608532839416,True,True,capacity_bin_area_imputation
+L100000100012,Callide Oxyfuel Project,Australia,30.0,5.63183935546875,0.0,184.21064882334977,1.1404454379869633,True,True,powerplant_polygon_proxy
+L100000100014,Collinsville power station,Australia,180.0,5.78783935546875,0.0,178.12781828684402,0.271215990131044,True,True,capacity_bin_area_imputation
+L100000100028,Northern Augusta power station,Australia,520.0,5.52383935546875,0.0,255.89726162974912,2.435588803604064,True,True,industrial_polygon_proxy
+L100000100029,Playford power station,Australia,240.0,5.52383935546875,0.0,256.48139382410267,2.874926530415672,True,True,industrial_polygon_proxy
+L100000100031,Anglesea power station,Australia,160.0,4.37256005859375,0.0,13.163882266117758,36.425342842173926,True,False,capacity_bin_area_imputation
+L100000100033,Energy Brix power station,Australia,150.0,4.24848046875,0.0,107.61437863674374,0.7470496309921618,True,True,capacity_bin_area_imputation
+L100000100034,Hazelwood power station,Australia,1600.0,4.24848046875,0.0,106.73798188137346,2.9871617918128153,True,True,powerplant_polygon_proxy
+L100000100041,Kwinana power station,Australia,640.0,5.328,0.0,14.991666162741724,3.022575022469697,True,True,powerplant_polygon_proxy
+L100000100044,St Andrae power station,Austria,192.0,3.46680029296875,0.0,22.950493173646137,2.943679462365049,True,True,capacity_bin_area_imputation
+L100000100046,Duernrohr power station,Austria,802.0,3.2066396484375,0.0,27.54656664085764,0.20037036405833758,True,True,powerplant_polygon_proxy
+L100000100047,Mellach power station,Austria,246.0,3.46680029296875,0.0,13.339694871969419,0.2280636150489638,True,True,powerplant_polygon_proxy
+L100000100048,Voitsberg power station,Austria,330.0,3.23568017578125,0.0,20.071961499525568,2.1364701600787197,True,True,capacity_bin_area_imputation
+L100000100049,Zeltweg power station,Austria,137.0,3.23568017578125,0.0,25.63862871804045,11.847064451727658,True,True,capacity_bin_area_imputation
+L100000100051,Riedersbach power station,Austria,220.0,3.2493603515625,0.0,0.41823184071074593,0.2949178352047129,True,True,powerplant_polygon_proxy
+L100000100052,Timelkam power station,Austria,66.0,3.2493603515625,0.0,34.9201174782474,0.1905763670866133,True,True,powerplant_polygon_proxy
+L100000100084,Mol power station,Belgium,255.0,3.02568017578125,0.0,31.512133269765428,0.6905106948801987,True,True,capacity_bin_area_imputation
+L100000100086,Ruien power station,Belgium,550.0,3.10680029296875,0.0,18.58587227567476,0.24421761486182283,True,True,capacity_bin_area_imputation
+L100000100087,Amercoeur power station,Belgium,252.0,3.036720703125,0.0,12.68856308802152,2.3699289336472953,True,True,powerplant_polygon_proxy
+L100000100088,Farciennes power station,Belgium,202.0,3.036720703125,0.0,2.3512198309762256,0.10288024836044475,True,True,capacity_bin_area_imputation
+L100000100089,Monceau-Sur-Sambre power station,Belgium,216.0,3.036720703125,0.0,13.981554731940257,0.969859207733216,True,True,powerplant_polygon_proxy
+L100000100090,Awirs power station,Belgium,425.0,3.036720703125,0.0,10.977100875521586,0.2376724119480767,True,True,powerplant_polygon_proxy
+L100000100092,Genk-Langerlo power station,Belgium,560.0,3.036720703125,0.0,8.983139696326498,0.4049741646823494,True,True,powerplant_polygon_proxy
+L100000100121,São Luis Alumar power station,Brazil,76.0,5.226,0.0,7.344176306687569,6.505714172165984,True,True,capacity_bin_area_imputation
+L100000100122,Barcarena Alunorte power station,Brazil,104.0,5.20007958984375,0.0,43.17536615460611,2.472915330453358,True,True,capacity_bin_area_imputation
+L100000100145,Varna power station,Bulgaria,1260.0,3.917279296875,0.0,11.415539169068232,0.3934639155312225,True,True,powerplant_polygon_proxy
+L100000100146,Svilosa power station,Bulgaria,120.0,3.9208798828125,0.0,61.002833978122105,35.01052538736772,True,False,capacity_bin_area_imputation
+L100000100160,Alberta Sundance power station,Canada,2228.0,3.41304052734375,0.0,69.50754538590422,4.397645472961545,True,True,powerplant_polygon_proxy
+L100000100161,Battle River power station,Canada,749.0,3.60383935546875,0.0,149.87074770471085,0.20699682481711407,True,True,powerplant_polygon_proxy
+L100000100163,Genesee power station,Canada,1346.0,3.41304052734375,0.0,57.090735061267516,0.39077133605466424,True,True,powerplant_polygon_proxy
+L100000100164,H.R. Milner power station,Canada,150.0,3.1591201171875,0.0,371.18496253807757,119.44751019245369,False,False,powerplant_polygon_proxy
+L100000100165,Keephills power station,Canada,1301.4,3.41304052734375,0.0,63.19569683972873,5.83732372901185,True,True,powerplant_polygon_proxy
+L100000100166,Sheerness power station,Canada,780.0,3.7108798828125,0.0,151.28272159079017,64.05443675598092,True,False,powerplant_polygon_proxy
+L100000100167,Wabamun power station,Canada,537.0,3.41304052734375,0.0,64.72537985581504,0.07455241006788718,True,True,capacity_bin_area_imputation
+L100000100168,Manitoba Brandon power station,Canada,105.0,3.7773603515625,0.0,194.4820889373889,0.5004555764065198,True,True,powerplant_polygon_proxy
+L100000100170,Grand Lake power station,Canada,60.0,3.467279296875,0.0,45.91825896499137,64.97832480260921,True,False,powerplant_polygon_proxy
+L100000100174,Lambton power station,Canada,2000.0,3.7766396484375,0.0,46.39166673690901,0.16529263948086875,True,True,capacity_bin_area_imputation
+L100000100175,Nanticoke power station,Canada,3984.0,3.73968017578125,0.0,53.1687658190804,0.46453318684984285,True,True,capacity_bin_area_imputation
+L100000100180,Patache power station,Chile,154.0,5.58480029296875,0.0,313.23509185633526,0.17145727994462118,False,False,powerplant_polygon_proxy
+L100000100184,Mejillones power station,Chile,709.0,6.17904052734375,0.0,532.0172168972854,1.1262698353081513,False,False,powerplant_polygon_proxy
+L100000100185,Nueva Tocopilla power station,Chile,277.0,5.72807958984375,0.0,456.7761962981621,60.20870335146116,False,False,powerplant_polygon_proxy
+L100000100186,Tocopilla power station,Chile,441.0,5.72807958984375,0.0,456.7681312510768,60.38673522338938,False,False,powerplant_polygon_proxy
+L100000100195,Bocamina power station,Chile,478.0,4.81919970703125,0.0,25.191798830891177,4.646272503756084,True,True,powerplant_polygon_proxy
+L100000100209,Huaibei power station,China,1160.0,3.68231982421875,0.0,108.3912268126109,0.5697679312642473,True,True,capacity_bin_area_imputation
+L100000100227,Huainan Xinzhuangzi power station,China,300.0,3.5848798828125,0.0,181.32235127749644,2.012872306219155,True,True,capacity_bin_area_imputation
+L100000100235,Pansan power station,China,270.0,3.5848798828125,0.0,184.26686351259664,11.19962863020313,True,True,industrial_polygon_proxy
+L100000100247,Wuhu Zhaoda power station,China,250.0,3.59616064453125,0.0,57.19468504680892,3.0133214095213923,True,True,powerplant_polygon_proxy
+L100000100252,Beijing Jingneng power station,China,150.0,3.95304052734375,0.0,15.057778853962924,5.654836827197502,True,True,industrial_polygon_proxy
+L100000100253,Beijing Yire power station,China,400.0,3.95304052734375,0.0,7.186150584732456,3.7196059961608943,True,True,powerplant_polygon_proxy
+L100000100254,Gaojing power station,China,600.0,3.95304052734375,0.0,15.443015494558159,5.945460018811414,True,True,capacity_bin_area_imputation
+L100000100255,Huaneng Beijing power station,China,75.0,3.95304052734375,0.0,10.297748372621703,1.2100828552303218,True,True,powerplant_polygon_proxy
+L100000100256,Shijingshan power station,China,800.0,3.95304052734375,0.0,16.14002801680838,4.899586602544318,True,True,industrial_polygon_proxy
+L100000100262,Chongqing Jiulong power station,China,200.0,3.00383935546875,0.0,121.7159582312761,8.206736216988094,True,True,capacity_bin_area_imputation
+L100000100266,Chongqing power station,China,400.0,3.00383935546875,0.0,122.70295774100666,7.635432716032551,True,True,capacity_bin_area_imputation
+L100000100281,Yongchuan Songgai power station,China,270.0,3.05280029296875,0.0,43.64433947226842,15.811714488035948,True,True,capacity_bin_area_imputation
+L100000100290,Hengfa power station,China,100.0,3.76368017578125,0.0,118.89705036459793,24.529686701110645,True,True,capacity_bin_area_imputation
+L100000100313,Liancheng-1 power station,China,200.0,4.379279296875,0.0,158.05030853387706,46.45946656709829,True,False,powerplant_polygon_proxy
+L100000100323,Lanzhou cogen power station,China,220.0,4.51583935546875,0.0,238.07558442779518,33.0101712787192,True,False,industrial_polygon_proxy
+L100000100349,Guangdong Xingning power station,China,270.0,3.852,0.0,176.22542082912096,9.778791149097518,True,True,industrial_polygon_proxy
+L100000100364,Guangzhou Meishan Cogen power station,China,60.0,4.0766396484375,0.0,6.688791998977514,2.6473901037247067,True,True,industrial_polygon_proxy
+L100000100366,Guangzhou power station,China,240.0,3.76583935546875,0.0,4.478044535476134,1.0130558149213391,True,True,powerplant_polygon_proxy
+L100000100368,Guangzhou Wanglong Cogen power station,China,200.0,3.76583935546875,0.0,4.766526506371196,5.361384978323933,True,True,powerplant_polygon_proxy
+L100000100373,Hengyun-B power station,China,150.0,3.76583935546875,0.0,2.694807142461018,2.0981817160923257,True,True,powerplant_polygon_proxy
+L100000100396,Meixian power station,China,620.0,3.90504052734375,0.0,196.1484709886673,6.714372774760128,True,True,capacity_bin_area_imputation
+L100000100403,Ruiming power station,China,250.0,3.76583935546875,0.0,2.609905873317075,2.165747945679511,True,True,powerplant_polygon_proxy
+L100000100405,Guangdong Shajiao power complex,China,3970.0,4.0766396484375,0.0,14.583427112223294,14.400084275283572,True,True,powerplant_polygon_proxy
+L100000100406,Shantou Songshan power station,China,100.0,4.0823994140625,0.0,177.83230216027533,3.677315837174916,True,True,capacity_bin_area_imputation
+L100000100416,Yangshan Yueyang power station,China,135.0,3.41951953125,0.0,111.41005529015617,22.145579881095074,True,True,capacity_bin_area_imputation
+L100000100419,Yuehua Huangpu power station,China,660.0,3.76583935546875,0.0,2.745869783191711,2.2875886995140697,True,True,powerplant_polygon_proxy
+L100000100420,Lianzhou power station,China,520.0,3.41951953125,0.0,110.07034248654878,37.06426215686638,True,False,capacity_bin_area_imputation
+L100000100449,Liuzhou City power station,China,440.0,3.42792041015625,0.0,209.2249035415038,4.009642871862064,True,True,industrial_polygon_proxy
+L100000100473,Duyun City power station,China,60.0,3.13007958984375,0.0,100.10655882809344,48.5710343602302,True,False,capacity_bin_area_imputation
+L100000100474,Guiyang power station,China,600.0,3.24216064453125,0.0,25.983363776435244,10.642190095264972,True,True,industrial_polygon_proxy
+L100000100481,Kaili power station,China,500.0,3.13007958984375,0.0,144.34929878890136,11.078079893672687,True,True,capacity_bin_area_imputation
+L100000100506,Qingzhen power station,China,658.0,3.24216064453125,0.0,16.922734643395675,12.518738988136846,True,True,capacity_bin_area_imputation
+L100000100509,Shuicheng power station,China,115.0,3.76056005859375,0.0,169.05354239646744,13.641184522800632,True,True,powerplant_polygon_proxy
+L100000100528,Zunyi power station,China,250.0,3.089279296875,0.0,82.12139052299347,16.35097054690906,True,True,capacity_bin_area_imputation
+L100000100561,Hengshui City power station,China,100.0,3.8428798828125,0.0,141.40794041912966,23.83996024276893,True,True,powerplant_polygon_proxy
+L100000100565,Shijiazhuang Cogen power station,China,125.0,4.08695947265625,0.0,82.57335151974901,12.314555146555215,True,True,powerplant_polygon_proxy
+L100000100583,Shijiazhuang Dongfang-2 Cogen power station,China,100.0,4.08695947265625,0.0,79.97849515740533,11.78700681592289,True,True,capacity_bin_area_imputation
+L100000100589,Taocheng power station,China,50.0,3.8428798828125,0.0,135.3710422871596,18.994154407495063,True,True,capacity_bin_area_imputation
+L100000100596,Yiwuling power station,China,210.0,3.906240234375,0.0,147.51168635999667,26.95081414820264,True,True,capacity_bin_area_imputation
+L100000100597,Yuning Cogen Power Station,China,100.0,3.88895947265625,0.0,134.18106639990427,21.659569225143237,True,True,powerplant_polygon_proxy
+L100000100600,Zunhua-1 power station,China,100.0,4.2026396484375,0.0,73.9370128102749,23.02102530039936,True,True,capacity_bin_area_imputation
+L100000100627,Jiamusi-1 power station,China,400.0,3.80783935546875,0.0,408.6835860838585,22.75866730202839,False,False,powerplant_polygon_proxy
+L100000100649,Dengfeng-1 power station,China,840.0,3.70704052734375,0.0,58.289044836047516,7.11651825166391,True,True,capacity_bin_area_imputation
+L100000100652,Dongfang Yima power station,China,270.0,3.83831982421875,0.0,61.424776143094704,2.6019533885947537,True,True,capacity_bin_area_imputation
+L100000100654,Gongyi-2 power station,China,100.0,3.75768017578125,0.0,39.95511876145641,23.3163184853882,True,True,capacity_bin_area_imputation
+L100000100666,Henan Xinwang power station,China,270.0,3.70704052734375,0.0,49.53106840695728,17.861709074395844,True,True,capacity_bin_area_imputation
+L100000100670,Henan Zhongmai Yong'an power station,China,200.0,3.75768017578125,0.0,39.79528443885027,23.169459202777954,True,True,capacity_bin_area_imputation
+L100000100689,Luoyang Shoulong power station,China,110.0,3.75768017578125,0.0,27.578505066601515,15.238527654914707,True,True,powerplant_polygon_proxy
+L100000100690,Luoyang Shouyangshan power station,China,440.0,3.75768017578125,0.0,25.6705138306289,13.502140800029448,True,True,powerplant_polygon_proxy
+L100000100692,Luoyang Zhongyou power station,China,100.0,3.75768017578125,0.0,17.187031221572663,0.7042388580196269,True,True,capacity_bin_area_imputation
+L100000100694,Mianchi-2 power station,China,100.0,3.83831982421875,0.0,69.4525916010807,2.936163130121154,True,True,capacity_bin_area_imputation
+L100000100700,Pingmei Shenma power station,China,115.0,3.605759765625,0.0,115.41027581451378,3.2037936346455154,True,True,industrial_polygon_proxy
+L100000100701,Pushan-5 power station,China,250.0,3.59856005859375,0.0,116.98381969283581,8.035299187548597,True,True,capacity_bin_area_imputation
+L100000100705,Qinyang Changhuai power station,China,110.0,3.8553603515625,0.0,69.89172750801931,17.826770393695828,True,True,powerplant_polygon_proxy
+L100000100708,Shanqiu Fengyuan Aluminum power station,China,180.0,3.73343994140625,0.0,88.28520649518634,6.666524686098168,True,True,industrial_polygon_proxy
+L100000100719,Yichuan-2 power station,China,540.0,3.75768017578125,0.0,24.669522392538525,16.01841751927354,True,True,powerplant_polygon_proxy
+L100000100721,Yima Gezha power station,China,310.0,3.83831982421875,0.0,55.42021468486523,7.0480767026304925,True,True,powerplant_polygon_proxy
+L100000100724,Zhengzhou Taixiang cogen power station,China,270.0,3.70704052734375,0.0,23.497305722727752,8.709131907764755,True,True,capacity_bin_area_imputation
+L100000100725,Zhengzhou Xinli power station,China,1000.0,3.70704052734375,0.0,15.91189554761721,10.012874741006732,True,True,capacity_bin_area_imputation
+L100000100726,Zhengzhou Zhengdong power station,China,400.0,3.70704052734375,0.0,10.417188285277316,7.105637737582431,True,True,capacity_bin_area_imputation
+L100000100727,Zhongyue power station,China,110.0,3.70704052734375,0.0,64.44934175836565,5.5941181511175175,True,True,capacity_bin_area_imputation
+L100000100732,Dongfeng Captive power station,China,150.0,3.49151953125,0.0,71.1802629615507,11.980341981968108,True,True,capacity_bin_area_imputation
+L100000100775,Hunan Chuangyuan power station,China,600.0,3.2843994140625,0.0,171.32454578616546,12.342308343432725,True,True,capacity_bin_area_imputation
+L100000100777,Hunan Yongxing power station,China,120.0,3.38280029296875,0.05559746332174687,95.47231727888033,13.781313035803983,True,True,capacity_bin_area_imputation
+L100000100780,Leiyang Baiyang power station,China,120.0,3.3328798828125,0.0,50.99572015003981,11.321439196894062,True,True,powerplant_polygon_proxy
+L100000100791,Zhangjiajie Sangzi power station,China,120.0,3.07151953125,0.0,182.1935409244274,48.13133062598929,True,False,powerplant_polygon_proxy
+L100000100971,Changzhou Zhongtian Iron & Steel power station,China,60.0,3.62783935546875,0.0,47.44888686255021,10.422483059229078,True,True,capacity_bin_area_imputation
+L100000100976,Datang Nanjing Xiaguan-2 power station,China,250.0,3.62448046875,0.0,11.384585571740535,3.8197982719237515,True,True,capacity_bin_area_imputation
+L100000100980,APP Jinhuasheng Mill power station,China,200.0,3.62783935546875,0.0,7.246058201892004,4.2524088074657165,True,True,capacity_bin_area_imputation
+L100000100996,Suzhou Cogen power station,China,120.0,3.62783935546875,0.0,11.839391658113197,6.744763986786525,True,True,powerplant_polygon_proxy
+L100000101001,Yancheng power station,China,540.0,3.72983935546875,0.0,176.8025149608751,7.324497866419797,True,True,capacity_bin_area_imputation
+L100000101013,Jiawang power station,China,540.0,3.797279296875,0.0,45.02036472703798,5.428563957902984,True,True,capacity_bin_area_imputation
+L100000101019,Longgu Cogen power station,China,110.0,3.7348798828125,0.0,51.290673019558966,34.05321890260286,True,False,powerplant_polygon_proxy
+L100000101027,Nanjing-2 power station,China,235.0,3.62448046875,0.0,21.367590119079836,5.508803603466233,True,True,capacity_bin_area_imputation
+L100000101031,Sinopec Yizheng Chemical Fibre power station,China,240.0,3.65951953125,0.0,39.500649355986404,2.0723022794366774,True,True,powerplant_polygon_proxy
+L100000101040,Xuzhou Chacheng power station,China,435.0,3.797279296875,0.0,50.1897112404841,11.248710432309919,True,True,capacity_bin_area_imputation
+L100000101043,Xuzhou Jiangping Cogen power station,China,30.0,3.797279296875,0.0,54.267668916479074,11.723199128808123,True,True,capacity_bin_area_imputation
+L100000101048,Yixing Cogen power station,China,120.0,3.59904052734375,0.0,38.95270380293566,2.3240627067821005,True,True,capacity_bin_area_imputation
+L100000101076,Nanchang-1 power station,China,250.0,3.58607958984375,0.0,247.8542241926356,0.40693041506246425,True,True,capacity_bin_area_imputation
+L100000101096,Baishan waste coal power station,China,660.0,3.86183935546875,0.0,454.0911966816216,40.21577585456137,False,False,capacity_bin_area_imputation
+L100000101132,Dalian Chemical power station,China,100.0,3.97848046875,0.0,161.84004749664015,8.671816290093167,True,True,industrial_polygon_proxy
+L100000101137,Dalian-1 power station,China,72.0,3.97848046875,0.0,154.31789571432645,2.088077068789861,True,True,capacity_bin_area_imputation
+L100000101144,Fushun Wanghua Cogen power station,China,100.0,3.91416064453125,0.0,499.86013026789885,5.460840280084963,False,False,powerplant_polygon_proxy
+L100000101145,Fushun Xinya power station,China,100.0,3.80495947265625,0.0,522.5815835188918,28.97968936269489,False,False,powerplant_polygon_proxy
+L100000101147,Fushun CHP power station,China,673.8,3.91416064453125,0.0,504.74500476226746,10.757645520511085,False,False,industrial_polygon_proxy
+L100000101165,Liaoning-1 power station,China,650.0,3.80495947265625,0.0,523.1792633379671,29.712581275760755,False,False,powerplant_polygon_proxy
+L100000101166,Liaoning-2 power station,China,400.0,3.80495947265625,0.0,523.0633370256387,29.644225869392038,False,False,powerplant_polygon_proxy
+L100000101175,Shenhai power station,China,600.0,3.91416064453125,0.0,472.3229914372775,3.3325788313508418,False,False,powerplant_polygon_proxy
+L100000101211,Lingzhou power station,China,270.0,4.776240234375,0.0,338.9374911030755,5.353072072981058,False,False,capacity_bin_area_imputation
+L100000101217,Yinchuan power station,China,60.0,4.776240234375,0.0,319.7497616509444,46.483731415183115,False,False,capacity_bin_area_imputation
+L100000101270,Qunsheng power station,China,100.0,4.02216064453125,0.0,133.94780458842965,66.0515975335482,True,False,powerplant_polygon_proxy
+L100000101281,Yangguang power station,China,270.0,4.566720703125,0.0,93.65704242996853,25.265246657457663,True,True,powerplant_polygon_proxy
+L100000101298,Yulin Huitong Cogen power station,China,100.0,4.66704052734375,0.0,151.40170783532278,18.479434764356423,True,True,powerplant_polygon_proxy
+L100000101300,Yulin Shanghe power station,China,100.0,4.66704052734375,0.0,144.15078895230292,41.90676359631287,True,False,powerplant_polygon_proxy
+L100000101302,Yulin Yangguang power station,China,60.0,4.66704052734375,0.0,146.48322435951712,41.1940501288225,True,False,powerplant_polygon_proxy
+L100000101308,Binzhou Heating Supply Center power station,China,780.0,3.9263994140625,0.0,73.18081684376305,23.220656391547205,True,True,powerplant_polygon_proxy
+L100000101309,Binzhou Works power station,China,90.0,3.9263994140625,0.0,77.10994189110174,17.886108385443354,True,True,capacity_bin_area_imputation
+L100000101313,Shandong Xinfa Huaxin power station,China,650.0,3.863279296875,0.0,126.51941386222765,20.19050101318096,True,True,powerplant_polygon_proxy
+L100000101314,Shandong Xinfa Huayuan power station,China,755.0,3.863279296875,0.0,128.0556761117453,20.80637103452419,True,True,powerplant_polygon_proxy
+L100000101345,Huaneng Huangtai power station,China,250.0,3.91392041015625,0.0,95.49293985032728,9.248076488149838,True,True,powerplant_polygon_proxy
+L100000101350,Huaneng Qufu power station,China,450.0,3.7956005859375,0.0,45.1847878194245,17.71258095604971,True,True,powerplant_polygon_proxy
+L100000101353,Huaneng Yantai power station,China,800.0,3.8853603515625,0.0,16.276923882466235,2.7917774026460305,True,True,powerplant_polygon_proxy
+L100000101354,Huaneng Zhanhua power station,China,580.0,3.917759765625,0.0,79.35091354897204,19.075003355912113,True,True,capacity_bin_area_imputation
+L100000101367,Shandong Huayu aluminum power station,China,405.0,3.803279296875,0.0,12.276294060649764,1.2443974658442718,True,True,powerplant_polygon_proxy
+L100000101370,Liyan power station,China,692.0,3.7956005859375,0.0,75.29173715902456,32.63730837908293,True,False,powerplant_polygon_proxy
+L100000101378,Nantun Mine power station,China,100.0,3.7956005859375,0.0,68.11840106671609,24.779866306678972,True,True,capacity_bin_area_imputation
+L100000101396,Shandong Zhongtai power station,China,300.0,3.89856005859375,0.0,34.13581080962574,13.952388625047401,True,True,powerplant_polygon_proxy
+L100000101398,Shifeng power station,China,50.0,3.863279296875,0.0,133.18384027160445,13.593981988347982,True,True,powerplant_polygon_proxy
+L100000101407,Tuenmunwu power station,China,253.0,3.89856005859375,0.0,33.39759306534583,5.63584171342897,True,True,capacity_bin_area_imputation
+L100000101417,Weiqiao Town Textile cogen power station,China,180.0,3.9263994140625,0.0,81.29425104901453,19.545804960496163,True,True,powerplant_polygon_proxy
+L100000101421,Weiqiao Zouping-2 power station,China,180.0,3.91392041015625,0.0,105.15429538239151,19.1086907400451,True,True,powerplant_polygon_proxy
+L100000101422,Weiqiao Zouping-3 power station,China,1200.0,3.91392041015625,0.16882853286878527,103.7961726418599,19.173783570906505,True,True,powerplant_polygon_proxy
+L100000101423,Weiqiao Zouping-4 power station,China,480.0,3.91392041015625,0.0,103.84654134414981,18.151040438997427,True,True,powerplant_polygon_proxy
+L100000101424,Weiqiao Zouping-5 power station,China,480.0,3.91392041015625,0.0,103.11288639392093,19.090187102238247,True,True,powerplant_polygon_proxy
+L100000101427,Shandong Xinfa Xiwang power station,China,460.0,3.863279296875,0.0,128.74768773584785,21.715592899437812,True,True,powerplant_polygon_proxy
+L100000101431,Yanzhou Mine Jisan power station,China,270.0,3.7956005859375,0.0,79.53452625578497,29.4765789456274,True,True,powerplant_polygon_proxy
+L100000101470,Houma Jintian Cogen power station,China,100.0,3.9756005859375,0.0,149.50978226967464,18.017020922288985,True,True,powerplant_polygon_proxy
+L100000101471,Huadian Datong-1 power station,China,270.0,4.523279296875,0.0,101.92791419549677,15.882059001906923,True,True,powerplant_polygon_proxy
+L100000101499,Niangziguan power station,China,400.0,3.966240234375,0.0,22.710439017186754,18.885244386490175,True,True,capacity_bin_area_imputation
+L100000101521,Taiyuan Jinyang power station,China,50.0,4.21343994140625,0.0,95.33889629274309,13.218138524447532,True,True,powerplant_polygon_proxy
+L100000101541,Xishan Cogen power station,China,150.0,4.21343994140625,0.0,105.72144870110014,18.458954904140665,True,True,powerplant_polygon_proxy
+L100000101560,Sichuan Chuanmei Huarong Panzhihua Gangue Power Plant,China,270.0,4.72919970703125,0.0,457.642784693212,23.610278773925867,False,False,capacity_bin_area_imputation
+L100000101561,Chengdu Jialing power station,China,359.0,3.149279296875,0.0,30.12084487944402,3.206657274413147,True,True,industrial_polygon_proxy
+L100000101564,Douba power station,China,300.0,3.06119970703125,0.0,101.87014656942347,16.410352935011076,True,True,capacity_bin_area_imputation
+L100000101570,Huangjiaozhuang power station,China,400.0,3.06119970703125,0.0,92.70969019849635,14.049523011697286,True,True,capacity_bin_area_imputation
+L100000101582,Chentangzhuang power station,China,920.0,3.95904052734375,0.0,8.702419119735803,5.020259809905424,True,True,capacity_bin_area_imputation
+L100000101584,Tianjin-1 power station,China,150.0,3.95904052734375,0.0,15.087106793222953,11.90132313269701,True,True,capacity_bin_area_imputation
+L100000101642,Huadian Turpan power station,China,270.0,4.68168017578125,0.0,947.7093197610154,67.08306505188501,False,False,powerplant_polygon_proxy
+L100000101644,Huadian Weihuliang power station,China,250.0,4.30319970703125,0.023284327996376763,862.1674934341985,19.53803139950334,False,False,industrial_polygon_proxy
+L100000101664,Kuitun-2 power station,China,100.0,4.1911201171875,0.0,650.6203588246234,8.006717860201816,False,False,powerplant_polygon_proxy
+L100000101680,Tashdian power station,China,250.0,4.67351953125,0.0,783.1961717239996,2.494156632316921,False,False,capacity_bin_area_imputation
+L100000101683,Tianfu East power station,China,405.0,4.2868798828125,0.0,741.9817496564865,11.589714192058924,False,False,capacity_bin_area_imputation
+L100000101687,Tianfu West power station,China,505.0,4.2868798828125,0.0,734.4403539048793,17.985007921336877,False,False,capacity_bin_area_imputation
+L100000101691,Tiechanggou power station,China,50.0,4.22831982421875,0.0,564.1555648348249,76.25740857700961,False,False,capacity_bin_area_imputation
+L100000101695,Urumuqi Huanpeng power station,China,60.0,4.30319970703125,0.0,824.971237307287,56.95463511177146,False,False,capacity_bin_area_imputation
+L100000101734,Hangzhou Union power station,China,50.0,3.53568017578125,0.0,122.90388253901436,1.5603243458553855,True,True,capacity_bin_area_imputation
+L100000101741,Keqiao power station,China,36.0,3.53568017578125,0.0,101.01029449136543,1.0621358577497988,True,True,capacity_bin_area_imputation
+L100000101748,Qianqing power station,China,260.0,3.53568017578125,0.0,109.9293486576764,1.2299288014761078,True,True,capacity_bin_area_imputation
+L100000101753,Xiaoshan power station,China,260.0,3.53568017578125,0.0,124.59196222311799,3.0209524551882274,True,True,powerplant_polygon_proxy
+L100000101777,Plana Nad Luznici power station,Czech Republic,46.5,3.13031982421875,0.0,19.70523667459656,4.877111636605407,True,True,powerplant_polygon_proxy
+L100000101786,Detmarovice power station,Czech Republic,800.0,3.01248046875,0.0,47.87796029787093,1.1052449798370538,True,True,powerplant_polygon_proxy
+L100000101788,Marianske Hory power station,Czech Republic,30.0,3.01248046875,0.0,58.19580234976543,15.308007605827067,True,True,industrial_polygon_proxy
+L100000101793,Prerov power station,Czech Republic,41.0,3.1113603515625,0.0,19.82405986463757,8.1911366463101,True,True,capacity_bin_area_imputation
+L100000101853,Provence power station,France,850.0,4.44216064453125,0.0,10.689341203194278,0.3403325991373215,True,True,powerplant_polygon_proxy
+L100000101854,La Poterne power station,France,63.0,3.74448046875,0.0,1.3346784271090362,1.584968478313959,True,True,capacity_bin_area_imputation
+L100000101855,Bois-Rouge power station,Réunion,108.0,5.7876005859375,0.0,206.9634123478288,16.602792676372363,True,True,powerplant_polygon_proxy
+L100000101857,Blénod power station,France,1000.0,3.28056005859375,0.0,18.875492109169873,0.3617000524779452,True,True,powerplant_polygon_proxy
+L100000101859,La Maxe power station,France,500.0,3.15192041015625,0.0,8.779032830231078,0.9991444249817106,True,True,capacity_bin_area_imputation
+L100000101860,Bouchain power station,France,250.0,3.10680029296875,0.0,16.68522587884934,0.4265555698582069,True,True,powerplant_polygon_proxy
+L100000101861,Hornaing-B power station,France,235.0,3.10680029296875,0.0,12.93014224375444,0.3531688496923193,True,True,capacity_bin_area_imputation
+L100000101862,Lucy-3 power station,France,266.0,3.5843994140625,0.0,86.87150965616132,14.681200317779155,True,True,industrial_polygon_proxy
+L100000101863,Le Havre power station,France,1480.0,3.19968017578125,0.0,15.416729447797108,0.18277976862596595,True,True,industrial_polygon_proxy
+L100000101864,Vitry power station,France,540.0,3.3146396484375,0.0,0.49632806957225356,0.40119926433982067,True,True,powerplant_polygon_proxy
+L100000101865,Albi power station,France,250.0,3.89448046875,0.0,3.4238899855169693,3.207771749580923,True,True,capacity_bin_area_imputation
+L100000101866,Le Gol power station,Réunion,122.0,5.513759765625,0.0,246.1731863052052,6.7029890126879845,True,True,powerplant_polygon_proxy
+L100000101872,Albbruck Mill power station,Germany,31.0,3.39743994140625,0.0,17.013927892144967,0.4021897656378619,True,True,industrial_polygon_proxy
+L100000101879,Pforzheim power station,Germany,30.0,3.2486396484375,0.0,22.58936028463989,6.110942609813026,True,True,powerplant_polygon_proxy
+L100000101881,Stuttgart-Muenster power station,Germany,96.4,3.2486396484375,0.0,5.343871311152948,2.840419247931428,True,True,powerplant_polygon_proxy
+L100000101882,Universitat Freiburg power station,Germany,36.0,3.4346396484375,0.0,18.76196157961474,5.808005574056911,True,True,capacity_bin_area_imputation
+L100000101883,Walheim power station,Germany,267.0,3.17280029296875,0.0,17.975358095478338,2.676329341580072,True,True,powerplant_polygon_proxy
+L100000101884,München Nord power station,Germany,365.0,3.25392041015625,0.0,3.331808828080928,0.25914363261996237,True,True,powerplant_polygon_proxy
+L100000101974,Ensdorf power station,Germany,430.0,3.15192041015625,0.0,3.179526089121574,0.18874104493420707,True,True,capacity_bin_area_imputation
+L100000101998,Megalopoli power station,Greece,850.0,4.66656005859375,0.0,156.78328540664492,83.60812969084505,True,False,capacity_bin_area_imputation
+L100000102002,Agios Dimitrios power station,Greece,1595.0,4.254240234375,0.0,84.89674321306924,0.257189207178576,True,True,powerplant_polygon_proxy
+L100000102003,Amyntaio power station,Greece,600.0,4.254240234375,0.0,55.403686224803806,0.3815874742412707,True,True,powerplant_polygon_proxy
+L100000102004,Florina (Meliti) Power Station,Greece,330.0,4.254240234375,0.0,34.61885650505417,0.334498808806144,True,True,powerplant_polygon_proxy
+L100000102005,Kardia power station,Greece,1250.0,4.254240234375,0.0,79.66706554946636,0.6242346525109195,True,True,powerplant_polygon_proxy
+L100000102006,Liptol power station,Greece,33.0,4.254240234375,0.0,71.63986450855671,23.659334036555055,True,True,capacity_bin_area_imputation
+L100000102008,Le Moule Power Station,Guadeloupe,102.0,5.62151953125,0.0,42.43247189540136,20.31103472375643,True,True,powerplant_polygon_proxy
+L100000102011,Las Palmas power station,Guatemala,83.0,5.39592041015625,0.0,47.033718981709036,0.12500982713258388,True,True,powerplant_polygon_proxy
+L100000102020,Bakony power station,Hungary,60.0,3.44016064453125,0.0,65.949206250401,24.15425281911212,True,True,powerplant_polygon_proxy
+L100000102021,Pecs power station,Hungary,60.0,3.57792041015625,0.0,4.235204741559834,3.2831166082932772,True,True,powerplant_polygon_proxy
+L100000102024,Oroszlány power station,Hungary,120.0,3.47880029296875,0.0,43.303478508486386,0.22952375863178312,True,True,powerplant_polygon_proxy
+L100000102026,Tiszapalkonya power station,Hungary,265.0,3.51456005859375,0.0,26.805463745824177,0.20195628531742005,True,True,powerplant_polygon_proxy
+L100000102027,Borsod power station,Hungary,90.0,3.51456005859375,0.0,26.882429348916023,1.6417300842091842,True,True,powerplant_polygon_proxy
+L100000102158,Korba Thermal power station,India,440.0,5.05080029296875,0.0,169.18364008165565,1.3231276072572056,True,True,powerplant_polygon_proxy
+L100000102191,Badarpur power station,India,705.0,4.89,0.0,3.8153021581202706,2.598397146541807,True,True,capacity_bin_area_imputation
+L100000102192,Rajghat power station,India,135.0,4.89,0.0,2.9992027209511964,5.349494595287751,True,True,powerplant_polygon_proxy
+L100000102236,Faridabad power station,India,165.0,4.89,0.0,16.82513790848961,4.820822584503217,True,True,capacity_bin_area_imputation
+L100000102509,GNDTP Bathinda power station,India,460.0,5.10551953125,0.0,114.41601008919372,25.279501002683666,True,True,powerplant_polygon_proxy
+L100000102667,Cossipore power station,India,160.0,4.572240234375,0.0,4.515618118509088,0.1478355937430955,True,True,powerplant_polygon_proxy
+L100000102784,Kalimantan Cement Works power station,Indonesia,55.0,4.90919970703125,0.0,165.38408082186874,0.372288306205501,True,True,powerplant_polygon_proxy
+L100000102840,Rutenberg power station,Israel,2250.0,5.47007958984375,0.0,41.08152967315922,42.739502817856064,True,False,powerplant_polygon_proxy
+L100000102841,Brindisi Nord power station,Italy,1280.0,4.4911201171875,0.0,2.20232881730734,0.25618542935314975,True,True,capacity_bin_area_imputation
+L100000102842,Brindisi Sud power station,Italy,660.0,4.41,0.0,9.295623185882157,0.4005431324989218,True,True,powerplant_polygon_proxy
+L100000102846,Monfalcone power station,Italy,336.0,3.84143994140625,0.0,19.895593631665843,0.1160203803036528,True,True,powerplant_polygon_proxy
+L100000102848,Enel Genova power station,Italy,295.0,3.93816064453125,0.0,0.7087543607257016,0.10167772877274853,True,True,capacity_bin_area_imputation
+L100000102849,La Spezia power station,Italy,600.0,3.93407958984375,0.0,4.4524686704006955,0.5639178815751315,True,True,powerplant_polygon_proxy
+L100000102851,Brescia power station,Italy,75.0,3.7766396484375,0.0,1.3626460010273223,0.0851864428154864,True,True,powerplant_polygon_proxy
+L100000102858,Vado Ligure power station,Italy,980.0,3.93816064453125,0.0,23.15498141564286,0.17093809307447116,True,True,powerplant_polygon_proxy
+L100000102859,Pietro Vannucci power station,Italy,150.0,4.248240234375,0.0,24.82033777395793,0.19471906427807661,True,True,powerplant_polygon_proxy
+L100000102860,Andrea Palladio power station,Italy,976.0,3.84143994140625,0.0,23.864245262061843,0.18997139483472314,True,True,powerplant_polygon_proxy
+L100000102861,Porto Marghera Enel power station,Italy,140.0,3.84143994140625,0.0,23.458952842521786,0.566055210060677,True,True,powerplant_polygon_proxy
+L100000102876,Suzukawa Energy Center,Japan,112.0,3.9036005859375,0.0,35.84619507839616,2.9653242466279552,True,True,powerplant_polygon_proxy
+L100000102885,Mizushima power station,Japan,156.0,3.9388798828125,0.0,20.72498227726414,0.34107642056847903,True,True,powerplant_polygon_proxy
+L100000102893,Miike Mine power station,Japan,47.5,3.82343994140625,0.0,14.774198603701132,10.59547282863303,True,True,powerplant_polygon_proxy
+L100000102894,Mikawa power station,Japan,47.5,3.82343994140625,0.0,24.659122432544375,0.09429902137055589,True,True,powerplant_polygon_proxy
+L100000102897,Summit Onahama power station,Japan,50.0,3.83904052734375,0.0,47.64788570185302,2.610091635033276,True,True,powerplant_polygon_proxy
+L100000102912,Ako Cement Plant power station,Japan,102.5,4.002720703125,0.0,41.21532875628472,13.334062754013036,True,True,powerplant_polygon_proxy
+L100000102931,Tosa Works power station,Japan,30.9,3.96216064453125,0.0,9.405383182453429,15.370960737284493,True,True,capacity_bin_area_imputation
+L100000102957,Tosa power station,Japan,167.0,3.96216064453125,0.0,7.235160298235165,0.9968734517507138,True,True,powerplant_polygon_proxy
+L100000102958,Hachinohe Mill power station,Japan,90.0,3.3453603515625,0.0,98.80623847471692,4.03406757964404,True,True,powerplant_polygon_proxy
+L100000103087,Nijmegen power station,Netherlands,632.0,3.02568017578125,0.0,13.693979543606979,0.5354091492128771,True,True,industrial_polygon_proxy
+L100000103090,Amer power station,Netherlands,1301.0,3.02568017578125,0.0,13.237799579112865,0.2594247243916498,True,True,powerplant_polygon_proxy
+L100000103092,Borssele power station,Netherlands,441.0,3.1283994140625,0.0,13.45790908803953,0.5882391488481743,True,True,capacity_bin_area_imputation
+L100000103158,Ilo power station,Peru,135.0,5.6136005859375,0.0,69.68138982214411,66.65448331149462,True,False,powerplant_polygon_proxy
+L100000103208,Siechnice power station,Poland,132.0,3.01992041015625,0.0,9.31621496030028,0.17832125325409698,True,True,powerplant_polygon_proxy
+L100000103217,Lodz-2 power station,Poland,87.0,3.035759765625,0.0,2.166311413065613,2.3089840293296158,True,True,industrial_polygon_proxy
+L100000103239,Blachownia power station,Poland,165.0,3.02568017578125,0.0,26.75430903203316,0.4135501319798818,True,True,powerplant_polygon_proxy
+L100000103243,Stalowa Wola power station,Poland,350.0,3.1043994140625,0.0,59.175878974427185,0.19474902547481288,True,True,powerplant_polygon_proxy
+L100000103259,Halemba power station,Poland,200.0,3.02568017578125,0.0,4.5020567023569305,0.20891556628741045,True,True,industrial_polygon_proxy
+L100000103266,Miechowice power station,Poland,110.0,3.02568017578125,0.0,5.864817072145847,0.2070987454813882,True,True,industrial_polygon_proxy
+L100000103282,Sines power station,Portugal,1296.0,5.0496005859375,0.0,0.8114315805542495,0.227789733249765,True,True,industrial_polygon_proxy
+L100000103283,Pego power station,Portugal,682.0,4.64280029296875,0.0,28.073173491872275,0.4726191209063587,True,True,powerplant_polygon_proxy
+L100000103284,Arad power station,Romania,100.0,3.60719970703125,0.0,2.6685991618707763,5.767299038686097,True,True,powerplant_polygon_proxy
+L100000103285,Bacau CHP power station,Romania,60.0,3.594720703125,0.0,28.692411581885416,1.3756089544850114,True,True,capacity_bin_area_imputation
+L100000103286,Oradea power station,Romania,100.0,3.51456005859375,0.0,107.73825492571598,8.153529777382019,True,True,powerplant_polygon_proxy
+L100000103288,Brasov power station,Romania,130.0,3.56448046875,0.0,2.5758355039134018,1.9725571823230663,True,True,powerplant_polygon_proxy
+L100000103289,Doicesti power station,Romania,400.0,3.56448046875,0.11904561978875758,49.812009719857386,0.29855540274955894,True,True,capacity_bin_area_imputation
+L100000103291,Isalnita power station,Romania,315.0,3.8306396484375,0.0,10.197833885518234,0.2791210943923273,True,True,powerplant_polygon_proxy
+L100000103293,Giurgiu power station,Romania,150.0,3.9208798828125,0.0,59.17338701312148,9.717131453278565,True,True,powerplant_polygon_proxy
+L100000103297,Mintia-Deva power station,Romania,1285.0,3.54143994140625,0.0,102.38454552150961,0.5892519199759712,True,True,capacity_bin_area_imputation
+L100000103299,Iasi-2 power station,Romania,110.0,3.5308798828125,0.0,8.614848078719133,10.711588611758526,True,True,powerplant_polygon_proxy
+L100000103301,Romag Termo power station,Romania,340.0,3.7283994140625,0.0,3.707161738914168,3.8998855323339514,True,True,capacity_bin_area_imputation
+L100000103303,Suceava power station,Romania,100.0,3.5308798828125,0.0,87.24409466126008,5.427256333993698,True,True,capacity_bin_area_imputation
+L100000103316,Argayash power station,Russia,236.0,3.0153603515625,0.0,132.13095829423676,0.18503323406981084,True,True,powerplant_polygon_proxy
+L100000103359,Kashirskaya power station,Russia,930.0,3.06383935546875,0.0,81.35775666323514,0.2630514377319387,True,True,powerplant_polygon_proxy
+L100000103371,Novotroitskaya Ural Steel power station,Russia,110.0,3.654240234375,0.0,479.1329074532557,0.18885083909989747,False,False,powerplant_polygon_proxy
+L100000103377,Vladivostok-2 power station,Russia,497.0,3.7473603515625,0.0,5.273079469124758,0.2610802754879031,True,True,powerplant_polygon_proxy
+L100000103379,Experimental TES power station,Russia,112.0,3.64151953125,0.0664111953333736,67.68238643648158,24.556569167560927,True,True,powerplant_polygon_proxy
+L100000103383,Sakhalin GRES-1 power station,Russia,284.0,3.072,0.0,230.5774349229029,118.07875880135393,True,False,powerplant_polygon_proxy
+L100000103410,Vojany I power station,Slovakia,660.0,3.28151953125,0.0,34.13531203769111,0.43945557939827296,True,True,industrial_polygon_proxy
+L100000103411,Kosice power station,Slovakia,121.0,3.28151953125,0.0,0.8458490968313537,9.865391259178537,True,True,powerplant_polygon_proxy
+L100000103415,Novaky power station,Slovakia,472.0,3.25704052734375,0.0,52.83511229075513,2.212780610110064,True,True,powerplant_polygon_proxy
+L100000103416,Martinska power station,Slovakia,32.0,3.01248046875,0.0,94.38339422555511,6.115939175643697,True,True,powerplant_polygon_proxy
+L100000103420,Trbovlje power station,Slovenia,125.0,3.46680029296875,0.0,39.01246162905964,0.5030473233599317,True,True,powerplant_polygon_proxy
+L100000103446,Komati power station,South Africa,1000.0,5.4866396484375,0.0,119.45981890987326,0.29322946529052996,True,True,powerplant_polygon_proxy
+L100000103464,Yongdong power station,South Korea,325.0,3.8066396484375,0.0,107.29839784399887,11.432585891768777,True,True,powerplant_polygon_proxy
+L100000103472,Honam power station,South Korea,500.0,3.99648046875,0.0,83.17359858998006,4.172213325276399,True,True,powerplant_polygon_proxy
+L100000103481,Seocheon power station,South Korea,400.0,3.90048046875,0.0,82.97369683693437,22.944570245828658,True,True,powerplant_polygon_proxy
+L100000103493,Bahia de Algeciras power station,Spain,753.0,5.04983935546875,0.0,97.92544269499498,0.07708368864195658,True,True,powerplant_polygon_proxy
+L100000103494,Litoral de Almería power station,Spain,1159.0,4.9888798828125,0.0,53.307155881819654,0.2671006688851893,True,True,capacity_bin_area_imputation
+L100000103495,Los Barrios power station,Spain,589.0,5.04983935546875,0.0,100.34731707857992,0.20822633109865032,True,True,powerplant_polygon_proxy
+L100000103496,Puente Nuevo power station,Spain,400.0,4.9236005859375,0.0,111.73492178082412,28.009312743032027,True,True,capacity_bin_area_imputation
+L100000103497,Escucha power station,Spain,160.0,4.56504052734375,0.0,108.73441306399837,0.19893100194749821,True,True,capacity_bin_area_imputation
+L100000103498,Teruel power station,Spain,1102.0,4.56504052734375,0.0,96.73557789194938,2.8593230714688875,True,True,powerplant_polygon_proxy
+L100000103499,Aboño power station,Spain,916.2,3.653759765625,0.0,24.07031584040838,0.4363324052770962,True,True,powerplant_polygon_proxy
+L100000103500,La Pereda Hunosa power station,Spain,50.0,3.653759765625,0.0,10.592592734256547,0.1711004259459499,True,True,powerplant_polygon_proxy
+L100000103501,Lada power station,Spain,563.0,3.653759765625,0.0,15.876044700888388,1.5566781070298774,True,True,capacity_bin_area_imputation
+L100000103502,Narcea power station,Spain,595.0,3.70056005859375,0.0,43.99090540681037,0.18977116656576934,True,True,capacity_bin_area_imputation
+L100000103503,Soto de Ribera power station,Spain,322.0,3.653759765625,0.0,5.619652651410124,1.0615308704030415,True,True,capacity_bin_area_imputation
+L100000103505,Torrelavega Mill power station,Spain,37.0,3.6336005859375,0.0,22.892918238420137,1.7499125093863557,True,True,powerplant_polygon_proxy
+L100000103506,Anllares power station,Spain,365.0,4.2331201171875,0.0,79.8273281606948,0.22566741873829807,True,True,capacity_bin_area_imputation
+L100000103507,Compostilla power station,Spain,1340.6000000000001,4.2331201171875,0.0,82.4313903127259,0.23387895684171,True,True,capacity_bin_area_imputation
+L100000103508,La Robla Fenosa power station,Spain,655.0,4.41048046875,0.0,23.3646129690185,0.26020970954339395,True,True,powerplant_polygon_proxy
+L100000103509,Velilla del Río Carrión power station,Spain,515.6,4.35456005859375,0.0,62.84462474836831,0.19341759802030062,True,True,capacity_bin_area_imputation
+L100000103510,Puertollano power station,Spain,590.0,4.9236005859375,0.0,166.2781586612561,0.44506101592566333,True,True,powerplant_polygon_proxy
+L100000103511,Puertollano IGCC power station,Spain,317.7,4.937279296875,0.0,164.6135772080117,0.5947587864701537,True,True,powerplant_polygon_proxy
+L100000103512,Pasajes power station,Spain,214.0,3.72456005859375,0.0,8.502505387769999,0.2537576759716503,True,True,capacity_bin_area_imputation
+L100000103513,As Pontes power station,Spain,1468.5,3.6816005859375,0.0,157.03247447517265,0.2738214226796505,True,True,powerplant_polygon_proxy
+L100000103514,Meirama power station,Spain,580.0,3.8433603515625,0.0,113.60129699482987,0.23338136157519132,True,True,capacity_bin_area_imputation
+L100000103517,Cercs power station,Spain,160.0,4.09895947265625,0.0,78.52643247689043,0.21721920683992443,True,True,capacity_bin_area_imputation
+L100000103534,Changhua power station,Taiwan,271.0,4.13543994140625,0.0,10.41592873840882,6.541777841894826,True,True,powerplant_polygon_proxy
+L100000103535,Chiayi Plant CY power station,Taiwan,40.0,4.368720703125,0.0,46.41512048322683,11.895543088052724,True,True,powerplant_polygon_proxy
+L100000103540,Jenwu power station,Taiwan,362.7,4.57968017578125,0.0,33.59675111928654,1.0592484945471856,True,True,powerplant_polygon_proxy
+L100000103549,Linkou Plant TP power station,Taiwan,36.0,3.7111201171875,0.0,2.0665592775556623,3.839123149375799,True,True,capacity_bin_area_imputation
+L100000103550,Shen'ao power station,Taiwan,400.0,3.7111201171875,0.0,1.480478247468937,4.596299718126101,True,True,capacity_bin_area_imputation
+L100000103551,Shu-Lin power station,Taiwan,52.0,3.810720703125,0.0,3.8513175660862844,4.200875418870536,True,True,powerplant_polygon_proxy
+L100000103585,TPI Coal power station,Thailand,150.0,5.0126396484375,0.0,100.65292747248536,5.938302711875828,True,True,powerplant_polygon_proxy
+L100000103728,Chernihiv power station,Ukraine,220.0,3.2486396484375,0.0,84.66347531463333,9.462281644472691,True,True,powerplant_polygon_proxy
+L100000103729,Kryvorizka power station,Ukraine,846.0,3.647279296875,0.0,114.8051141293565,1.1123573164087237,True,True,powerplant_polygon_proxy
+L100000103730,Prydniprovska power station,Ukraine,885.0,3.55895947265625,0.0,7.239123619725202,0.2569426478286411,True,True,capacity_bin_area_imputation
+L100000103732,Kurakhov power station,Ukraine,1532.0,3.63048046875,0.0,42.299154819199366,0.3450054962311937,True,True,powerplant_polygon_proxy
+L100000103743,Luganskaya power station,Ukraine,1020.0,3.5496005859375,0.0,136.41030074304322,0.286207139691671,True,True,capacity_bin_area_imputation
+L100000103749,Hassyan Clean-Coal Power Project,United Arab Emirates,1200.0,5.88456005859375,0.0,19.709572933303605,16.129003850444047,True,True,powerplant_polygon_proxy
+L100000103777,Charles R. Lowman Power Plant,United States,538.0,4.674720703125,0.0,172.24995066828077,0.290951640394773,True,True,powerplant_polygon_proxy
+L100000103778,Colbert Fossil Plant,United States,1350.0,4.43568017578125,0.0,105.66403252081892,0.27707799824001245,True,True,powerplant_polygon_proxy
+L100000103779,Gadsden Steam Plant,United States,138.0,4.41480029296875,0.0,95.33874289765251,0.7000540664473756,True,True,capacity_bin_area_imputation
+L100000103781,Gorgas Steam Plant,United States,1416.6999999999998,4.506,0.0,37.84747739397739,0.15997841522656317,True,True,capacity_bin_area_imputation
+L100000103782,Greene County Steam Plant,United States,568.4,4.61519970703125,0.0,120.67906947849887,0.1872533706085314,True,True,powerplant_polygon_proxy
+L100000103784,Mobile Energy Power Plant,United States,78.80000000000001,4.8088798828125,0.0,142.25360039727587,2.93820081060141,True,True,powerplant_polygon_proxy
+L100000103785,Widows Creek Fossil Plant,United States,1968.6,4.41480029296875,0.0,3.2600893460548757,0.3976356041806125,True,True,capacity_bin_area_imputation
+L100000103788,Cholla Generating Station,United States,1128.8,5.65992041015625,0.0,205.53722381761676,0.3846776015276512,True,True,capacity_bin_area_imputation
+L100000103790,H. Wilson Sundt Generating Station,United States,173.3,5.79431982421875,0.0,4.820636563811488,8.294933514398226,True,True,powerplant_polygon_proxy
+L100000103791,Navajo Generating Station,United States,2409.3,5.5643994140625,0.0,192.3051138022552,0.5477873291882471,True,True,capacity_bin_area_imputation
+L100000103798,ACE Cogeneration Facility,United States,116.0,5.80631982421875,0.0,147.8212645973113,84.85770794107503,True,False,powerplant_polygon_proxy
+L100000103800,Mt. Poso Cogeneration Plant,United States,62.0,5.58383935546875,0.0,129.52148494650302,23.356575084441968,True,True,capacity_bin_area_imputation
+L100000103801,Rio Bravo Jasmin Power Plant,United States,38.2,5.58383935546875,0.0,139.93255288950803,11.491957183981372,True,True,capacity_bin_area_imputation
+L100000103802,Rio Bravo Poso Power Plant,United States,38.2,5.58383935546875,0.0,126.10964607709727,18.72901341511207,True,True,capacity_bin_area_imputation
+L100000103803,Stockton Cogeneration Facility,United States,60.0,5.321759765625,0.0,9.058550672439448,12.821497672140058,True,True,capacity_bin_area_imputation
+L100000103804,Arapahoe Station,United States,240.5,4.73951953125,0.0,8.42528687938539,0.1555496948890802,True,True,powerplant_polygon_proxy
+L100000103805,Cameo Station,United States,50.0,5.0068798828125,0.0,178.43926067499945,0.08030759977409811,True,True,powerplant_polygon_proxy
+L100000103806,Cherokee Station,United States,801.0,4.8506396484375,0.0,3.3422558404877143,0.24000550794628905,True,True,powerplant_polygon_proxy
+L100000103810,Martin Drake Power Plant,United States,257.0,5.03183935546875,0.0,1.0971614768478173,6.55826587452773,True,True,powerplant_polygon_proxy
+L100000103811,Nucla Station,United States,79.3,5.08295947265625,0.0,261.7701450335778,2.7764478990066443,True,True,capacity_bin_area_imputation
+L100000103812,Pawnee Station,United States,552.3,4.7671201171875,0.0,103.58082681278879,0.4176640420336492,True,True,powerplant_polygon_proxy
+L100000103815,Valmont Station,United States,191.7,4.57968017578125,0.0,6.418445123819009,0.25754761700536666,True,True,powerplant_polygon_proxy
+L100000103816,AES Thames Generation Plant,United States,213.9,3.906,0.0,9.756980431835377,0.881487858159563,True,True,powerplant_polygon_proxy
+L100000103817,Bridgeport Harbor Station,United States,400.0,3.870240234375,0.0,8.370825232628057,0.35868621186270816,True,True,powerplant_polygon_proxy
+L100000103818,Edge Moor Power Plant,United States,698.0,4.06704052734375,0.0,3.783517336761088,0.5193718335755956,True,True,powerplant_polygon_proxy
+L100000103819,Indian River power station,United States,785.0,4.2031201171875,0.0,131.86657009448314,0.6518512415363071,True,True,capacity_bin_area_imputation
+L100000103821,C.D. McIntosh power station,United States,363.8,4.87080029296875,0.0,5.158010602809064,0.15893870998011095,True,True,powerplant_polygon_proxy
+L100000103822,Cedar Bay Cogeneration Plant,United States,291.6,4.794720703125,0.0,11.36259883203039,6.723859605243591,True,True,capacity_bin_area_imputation
+L100000103823,Central Power & Lime Power Plant,United States,125.0,4.962240234375,0.0,56.964945518619146,6.551639623923481,True,True,capacity_bin_area_imputation
+L100000103824,Gulf Clean Energy Center,United States,1135.1000000000001,4.90319970703125,0.0,61.12348697765143,0.30255371673087245,True,True,powerplant_polygon_proxy
+L100000103826,Deerhaven Generating Station,United States,250.7,4.85951953125,0.0,12.839217846842208,13.693583966382343,True,True,powerplant_polygon_proxy
+L100000103827,Fernandina Beach Mill power station,United States,96.9,4.794720703125,0.0,43.6607728183098,24.242103840420622,True,True,capacity_bin_area_imputation
+L100000103828,Indiantown Cogen power station,United States,395.4,4.9471201171875,0.0,80.91817768509074,4.948159486185707,True,True,powerplant_polygon_proxy
+L100000103829,Lansing Smith Generating Plant,United States,340.0,4.80431982421875,0.0,88.98464951598632,0.15730177278090327,True,True,capacity_bin_area_imputation
+L100000103831,Polk Power Station,United States,192.9,5.00568017578125,0.0,25.67086129213695,0.3946217048173534,True,True,powerplant_polygon_proxy
+L100000103832,Scholz Generating Plant,United States,98.0,4.77983935546875,0.0,55.67702422528054,1.390147737655342,True,True,capacity_bin_area_imputation
+L100000103834,St. Johns River Power Park,United States,1358.0,4.794720703125,0.0,15.383407352964582,9.837082981357034,True,True,capacity_bin_area_imputation
+L100000103837,Hammond Steam Generating Station,United States,953.0,4.41480029296875,0.0,60.95974203612957,0.21410736552839943,True,True,capacity_bin_area_imputation
+L100000103838,Harllee Branch Generating Plant,United States,1746.2,4.56168017578125,0.0,48.01847804940002,7.432236555908062,True,True,industrial_polygon_proxy
+L100000103839,International Paper Savannah Mill,United States,154.0,4.692240234375,0.0,70.03244383512231,5.439095308555367,True,True,powerplant_polygon_proxy
+L100000103840,Kraft Plant,United States,207.9,4.692240234375,0.0,65.8733301349064,0.17714782335779047,True,True,capacity_bin_area_imputation
+L100000103842,McDonough Steam Generating Plant,United States,598.4,4.51343994140625,0.0,2.5938759191796077,0.15838738073704953,True,True,powerplant_polygon_proxy
+L100000103843,McIntosh Steam Plant,United States,177.6,4.692240234375,0.0,56.28373287425775,0.8623690524818076,True,True,powerplant_polygon_proxy
+L100000103844,Mitchell Steam Generating Plant (Georgia),United States,163.2,4.7793603515625,0.0,110.15954192710228,0.13025508023815588,True,True,capacity_bin_area_imputation
+L100000103848,Wansley Plant,United States,1904.0,4.49831982421875,0.0,16.99332881806509,0.30997497318931233,True,True,powerplant_polygon_proxy
+L100000103850,Yates Steam Generating Plant,United States,1487.3,4.51343994140625,0.0,20.76704180915907,1.172256958333554,True,True,powerplant_polygon_proxy
+L100000103851,AES Hawaii Generation Plant,United States,203.0,5.8356005859375,0.0,4.115001974898117,0.5202476881858745,True,True,powerplant_polygon_proxy
+L100000103854,Coffeen power station,United States,1005.5,4.11095947265625,0.0,54.60225184709317,0.2611722733960984,True,True,capacity_bin_area_imputation
+L100000103855,Crawford Generating Station,United States,597.0,3.84407958984375,0.0,1.0945010725034343,2.8042021257952556,True,True,capacity_bin_area_imputation
+L100000103857,Duck Creek Station,United States,96.0,4.06319970703125,0.0,45.292865539067556,0.49199918319903807,True,True,capacity_bin_area_imputation
+L100000103858,Edwards Generation Plant,United States,780.3,4.06319970703125,0.0,17.177305847075687,6.506053659227721,True,True,capacity_bin_area_imputation
+L100000103859,Fisk Generating Station,United States,374.1,3.84407958984375,0.0,0.6963055462599138,2.3869370177758693,True,True,powerplant_polygon_proxy
+L100000103861,Havana power station,United States,488.0,4.062720703125,0.0,65.83811688140241,10.146204258496537,True,True,capacity_bin_area_imputation
+L100000103862,Hennepin power station,United States,306.3,3.9753603515625,0.0,66.68270473068502,0.15507211130759008,True,True,capacity_bin_area_imputation
+L100000103863,Hutsonville power station,United States,150.0,4.0413603515625,0.0,99.97087805102325,0.25442021931257114,True,True,capacity_bin_area_imputation
+L100000103864,Joliet 29 Generating Station,United States,1320.0,3.9023994140625,0.0,6.968590048689852,0.12601515589367243,True,True,capacity_bin_area_imputation
+L100000103865,Joliet 9 Generating Station,United States,360.4,3.9023994140625,0.0,6.968590048689852,0.12601515589367243,True,True,capacity_bin_area_imputation
+L100000103866,Joppa Steam Plant,United States,1099.8,4.2091201171875,0.0,12.8569560942356,0.4873376977073407,True,True,capacity_bin_area_imputation
+L100000103869,Meredosia power station,United States,355.4,4.116240234375,0.0,124.54452304547131,0.43162738258351324,True,True,powerplant_polygon_proxy
+L100000103874,Vermilion power station,United States,182.3,3.9926396484375,0.0,42.98998164413459,21.024965390507926,True,True,capacity_bin_area_imputation
+L100000103875,Waukegan Generating Station,United States,802.7,3.6746396484375,0.0,20.778490907498124,0.3004632275767713,True,True,powerplant_polygon_proxy
+L100000103876,Will County Generating Station,United States,1268.8,3.9023994140625,0.0,10.903586076123446,1.273041776858631,True,True,capacity_bin_area_imputation
+L100000103877,Wood River Station,United States,500.1,4.17095947265625,0.0,17.099268966189637,0.1534461065805936,True,True,capacity_bin_area_imputation
+L100000103878,A. B. Brown power station,United States,530.4,4.18631982421875,0.0,37.24741887273612,17.660952940198417,True,True,powerplant_polygon_proxy
+L100000103879,Bailly Generating Station,United States,603.0,3.84407958984375,0.0,33.758325688549796,2.216175482620543,True,True,powerplant_polygon_proxy
+L100000103882,Dean Mitchell Generating Station,United States,522.0,3.84407958984375,0.0,12.121146333439148,2.040797789587819,True,True,capacity_bin_area_imputation
+L100000103883,Eagle Valley Station,United States,301.6,4.00295947265625,0.0,12.857495583772458,22.799187532935047,True,True,powerplant_polygon_proxy
+L100000103884,Edwardsport generating station (retired),United States,109.2,4.12704052734375,0.0,77.24253487808878,0.2951748449643389,True,True,powerplant_polygon_proxy
+L100000103887,Frank Ratts Generating Station,United States,234.0,4.12704052734375,0.0,59.83509741855718,1.6691878459443472,True,True,powerplant_polygon_proxy
+L100000103888,Gallagher Generating Station,United States,600.0,4.050720703125,0.0,7.264642415492122,0.16976812927075924,True,True,powerplant_polygon_proxy
+L100000103890,Harding Street Station,United States,663.0,4.00295947265625,0.0,5.934984152330602,0.2422549294322376,True,True,powerplant_polygon_proxy
+L100000103894,Purdue University Wade Utility Plant,United States,30.8,3.97007958984375,0.0,0.6359139691657406,7.734582067388467,True,True,powerplant_polygon_proxy
+L100000103897,State Line Plant,United States,614.0,3.84407958984375,0.0,0.05026361513465871,0.12271393935109763,True,True,capacity_bin_area_imputation
+L100000103898,Tanners Creek Plant,United States,1100.1,3.98519970703125,0.0,23.658086561238793,11.25204328694855,True,True,powerplant_polygon_proxy
+L100000103899,Wabash River Generating Station,United States,1164.7,4.0413603515625,0.0,83.23066936414723,0.18283344623990894,True,True,powerplant_polygon_proxy
+L100000103902,Ames Municipal Power Plant,United States,108.8,4.03368017578125,0.0,21.837590256662665,4.186427100651052,True,True,powerplant_polygon_proxy
+L100000103905,Burlington Generating Station,United States,212.0,4.08119970703125,0.0,98.85403944017933,8.122431169760116,True,True,powerplant_polygon_proxy
+L100000103907,Dubuque Generating Station,United States,37.5,3.9326396484375,0.0,6.741630143799994,11.216924179369384,True,True,powerplant_polygon_proxy
+L100000103908,Earl F. Wisdom Generating Station,United States,33.0,4.0708798828125,0.0,12.337626536629411,0.30053008401486975,True,True,powerplant_polygon_proxy
+L100000103909,Fair Station,United States,37.5,3.98783935546875,0.0,19.57754831698123,12.01616665016328,True,True,industrial_polygon_proxy
+L100000103912,Lansing power station,United States,312.0,3.8856005859375,0.0,106.88971887328654,0.20018880817352847,True,True,capacity_bin_area_imputation
+L100000103914,Milton Kapp Generating Station,United States,218.5,3.98783935546875,0.0,35.272276514731146,0.2847211872269177,True,True,capacity_bin_area_imputation
+L100000103917,Prairie Creek Generating Station,United States,198.8,4.025759765625,0.0,12.975958527938865,1.0834267164980376,True,True,powerplant_polygon_proxy
+L100000103918,Riverside (IA) power station,United States,136.0,3.98783935546875,0.0,3.081426488369306,0.11194214498108351,True,True,capacity_bin_area_imputation
+L100000103919,Streeter Station,United States,35.0,4.020240234375,0.0,6.089809420773404,6.8714692816942655,True,True,capacity_bin_area_imputation
+L100000103920,Sutherland Generating Station,United States,157.0,4.020240234375,0.0,57.77421547452711,0.3275862207012887,True,True,powerplant_polygon_proxy
+L100000103926,Quindaro power station,United States,239.1,4.230720703125,0.0,5.221982430143466,14.07365195564259,True,True,powerplant_polygon_proxy
+L100000103927,Riverton Power Plant,United States,87.5,4.37951953125,0.0,108.15625801030185,0.22693726422844873,True,True,powerplant_polygon_proxy
+L100000103928,Tecumseh Energy Center,United States,231.6,4.296720703125,0.0,62.23598584754707,0.3259048396181688,True,True,capacity_bin_area_imputation
+L100000103930,Big Sandy Plant,United States,1096.8,3.99743994140625,0.0,63.89068265255009,0.20401548947407633,True,True,powerplant_polygon_proxy
+L100000103932,Cane Run Station,United States,644.5999999999999,4.050720703125,0.0,13.376829256874624,3.5110249736884063,True,True,powerplant_polygon_proxy
+L100000103934,Coleman Station,United States,602.0,4.15680029296875,0.0,64.27267803568463,2.57218495743186,True,True,industrial_polygon_proxy
+L100000103936,Dale power station,United States,162.0,4.1311201171875,0.0,27.550615241184325,0.13385181208406777,True,True,capacity_bin_area_imputation
+L100000103939,Elmer Smith Station,United States,445.0,4.18631982421875,0.0,47.553809373129546,0.22712039670972417,True,True,capacity_bin_area_imputation
+L100000103942,Green River Generating Station,United States,263.6,4.18631982421875,0.0,37.56158390841442,0.10289125766326176,True,True,capacity_bin_area_imputation
+L100000103943,Green Station,United States,586.0,4.18631982421875,0.0,31.8008630479503,0.22756835289248917,True,True,powerplant_polygon_proxy
+L100000103944,Henderson Station,United States,405.0,4.18631982421875,0.0,31.8008630479503,0.22756835289248917,True,True,powerplant_polygon_proxy
+L100000103946,Paradise Fossil Plant,United States,2558.2,4.15680029296875,0.0,46.83905169710857,0.20145015296089777,True,True,powerplant_polygon_proxy
+L100000103947,Robert Reid Power Plant,United States,96.0,4.18631982421875,0.0,31.731570258503808,0.1581717776810611,True,True,powerplant_polygon_proxy
+L100000103952,Tyrone Generating Station,United States,75.0,4.0583994140625,0.0,30.516180076618973,16.341335402649268,True,True,capacity_bin_area_imputation
+L100000103956,Dolet Hills power station,United States,720.8,4.5628798828125,0.0,56.0201606233691,0.44532004551536414,True,True,capacity_bin_area_imputation
+L100000103959,Rumford Cogeneration Plant,United States,102.6,3.63792041015625,0.0,88.13154435889636,30.531655830320105,True,False,powerplant_polygon_proxy
+L100000103960,AES Warrior Run Generation Plant,United States,229.0,3.9023994140625,0.0,44.724036666628606,18.197944074248294,True,True,powerplant_polygon_proxy
+L100000103962,Chalk Point Generating Station,United States,728.0,4.242720703125,0.0,48.348191683801026,1.8824457066805858,True,True,powerplant_polygon_proxy
+L100000103963,Crane Generating Station,United States,399.8,4.04448046875,0.0,16.39764572108146,7.12809075618375,True,True,capacity_bin_area_imputation
+L100000103964,Dickerson Generating Station,United States,588.0,3.97751953125,0.0,16.60333350779167,0.9853181972639207,True,True,capacity_bin_area_imputation
+L100000103965,Herbert Wagner Generating Station,United States,495.0,4.04448046875,0.0,8.058355074155031,0.23389028498716327,True,True,powerplant_polygon_proxy
+L100000103966,NewPage Luke Mill Power Plant,United States,65.0,3.786720703125,0.0,73.42134049479301,12.351695174634846,True,True,capacity_bin_area_imputation
+L100000103967,Morgantown Generating Station,United States,1252.0,4.242720703125,0.0,42.812597517956746,1.0256874410926047,True,True,capacity_bin_area_imputation
+L100000103968,R. Paul Smith power station,United States,109.5,3.97751953125,0.0,34.37623087122612,11.77823252715776,True,True,capacity_bin_area_imputation
+L100000103969,Brayton Point power station,United States,1124.6,3.99095947265625,0.0,22.757705972395527,0.30213692522053376,True,True,industrial_polygon_proxy
+L100000103970,Mount Tom Station,United States,136.0,3.77951953125,0.0,18.73088069229842,9.189314796785123,True,True,powerplant_polygon_proxy
+L100000103971,Salem Harbor Station,United States,329.6,3.8191201171875,0.0,10.131113405450638,1.1865670482652264,True,True,capacity_bin_area_imputation
+L100000103972,Somerset Power Generating Station,United States,173.7,3.99095947265625,0.0,24.759124807041488,4.508878031614017,True,True,powerplant_polygon_proxy
+L100000103975,Cobb Generating Plant,United States,312.0,3.690720703125,0.0,66.33205533036754,0.1818784621097017,True,True,industrial_polygon_proxy
+L100000103976,Eckert Station,United States,375.0,3.78743994140625,0.0,7.771409808735692,0.7795538793787122,True,True,capacity_bin_area_imputation
+L100000103977,Erickson Station,United States,155.0,3.78743994140625,0.0,1.2193075921981298,0.24093619702412333,True,True,powerplant_polygon_proxy
+L100000103978,Harbor Beach Power Plant,United States,121.0,3.5843994140625,0.0,134.3935759486583,0.15547396301452396,True,True,industrial_polygon_proxy
+L100000103979,Sims Generating Station,United States,80.0,3.690720703125,0.0,53.21740531545292,6.4552564820061304,True,True,capacity_bin_area_imputation
+L100000103980,Endicott Generating Station,United States,55.0,3.78743994140625,0.0,70.51017731225878,17.448289744413024,True,True,capacity_bin_area_imputation
+L100000103981,Karn Generating Plant,United States,516.0,3.70031982421875,0.0,74.97721717646124,0.16144089434861922,True,True,powerplant_polygon_proxy
+L100000103984,Marysville Power Plant,United States,150.0,3.7766396484375,0.0,54.21171749769047,0.43862225343072037,True,True,powerplant_polygon_proxy
+L100000103986,Presque Isle Power Plant,United States,603.5,3.43583935546875,0.0,106.48674217399466,0.1395958101004043,True,True,capacity_bin_area_imputation
+L100000103987,River Rouge Power Plant,United States,650.6,3.79031982421875,0.0,6.503398228151611,0.20366225663737522,True,True,powerplant_polygon_proxy
+L100000103988,Shiras Station,United States,44.0,3.43583935546875,0.0,109.8147816447363,5.235021293231634,True,True,capacity_bin_area_imputation
+L100000103989,St. Clair Power Plant,United States,1547.0000000000002,3.7766396484375,0.0,44.871959657510146,0.24924818762210899,True,True,powerplant_polygon_proxy
+L100000103991,Trenton Channel Power Plant,United States,775.5,3.79031982421875,0.0,10.296182162796695,0.34378701107951554,True,True,industrial_polygon_proxy
+L100000103992,Weadock Generating Plant,United States,312.6,3.70031982421875,0.0,74.97721717646124,0.16144089434861922,True,True,powerplant_polygon_proxy
+L100000103993,Whiting Generating Plant,United States,345.40000000000003,3.83568017578125,0.0,14.899200861935741,0.11376035794301453,True,True,capacity_bin_area_imputation
+L100000103995,Wyandotte Municipal Power Plant,United States,32.0,3.79031982421875,0.0,4.399910397434535,1.3293092546690612,True,True,powerplant_polygon_proxy
+L100000103997,Black Dog Generating Station,United States,357.79999999999995,3.85943994140625,0.0,8.638867083477901,0.2309481000521105,True,True,capacity_bin_area_imputation
+L100000104000,Hoot Lake Plant,United States,129.0,3.91104052734375,0.0,84.3823562545468,2.8507251145982404,True,True,powerplant_polygon_proxy
+L100000104002,Northeast Power Station,United States,31.9,3.9146396484375,0.0,34.74372328531293,0.2663782319580712,True,True,capacity_bin_area_imputation
+L100000104005,Silver Lake Plant,United States,54.0,3.85416064453125,0.0,0.8592084591932275,16.741342168858797,True,True,capacity_bin_area_imputation
+L100000104006,Syl Laskin Energy Center,United States,116.0,3.5846396484375,0.0,78.14908104365541,0.11033975581240352,True,True,powerplant_polygon_proxy
+L100000104007,Taconite Harbor Energy Center,United States,252.0,3.503279296875,0.0,120.8544220671727,37.79076608299393,True,False,capacity_bin_area_imputation
+L100000104009,Jack Watson Generating Plant,United States,877.2,4.74,0.0,70.30945897770766,0.19303290831298958,True,True,powerplant_polygon_proxy
+L100000104011,Morrow Generating Plant,United States,400.0,4.6228798828125,0.0,108.56335680371443,0.9798194439814061,True,True,powerplant_polygon_proxy
+L100000104013,Asbury Generating Station,United States,212.8,4.37951953125,0.0,122.6125758993806,0.27807906628589074,True,True,capacity_bin_area_imputation
+L100000104014,Blue Valley Power Plant,United States,65.0,4.230720703125,0.0,14.639502903358437,5.466506172924453,True,True,capacity_bin_area_imputation
+L100000104015,Chamois power station,United States,44.0,4.2266396484375,0.0,53.23250446138139,8.676667255913202,True,True,capacity_bin_area_imputation
+L100000104019,James River power station,United States,209.0,4.34256005859375,0.0,14.32663202436255,3.9774742494378046,True,True,powerplant_polygon_proxy
+L100000104021,Lake Road (MO) power station,United States,90.0,4.230720703125,0.0,49.81952064650552,10.048868728949344,True,True,powerplant_polygon_proxy
+L100000104022,Meramec Power Plant,United States,923.0,4.17095947265625,0.0,26.642690155882363,7.236734356906456,True,True,powerplant_polygon_proxy
+L100000104023,Montrose Station,United States,563.1,4.26719970703125,0.0,91.436894545205,17.460557174226896,True,True,capacity_bin_area_imputation
+L100000104025,Rush Island power station,United States,1242.0,4.17095947265625,0.0,54.70450119119334,0.32631427638728155,True,True,powerplant_polygon_proxy
+L100000104026,Sibley Generating Station,United States,524.0,4.230720703125,0.0,24.84255820209182,0.2177082605155532,True,True,industrial_polygon_proxy
+L100000104032,Corette Plant,United States,172.8,4.12343994140625,0.0,2.5069518884649464,0.1581466189898763,True,True,capacity_bin_area_imputation
+L100000104035,Lewis & Clark Station,United States,50.0,4.0463994140625,0.0,59.27008567837801,55.40379838078841,True,False,powerplant_polygon_proxy
+L100000104045,North Valmy Station,United States,567.0,5.004720703125,0.0,247.53529551432834,0.32535701818558177,True,True,powerplant_polygon_proxy
+L100000104046,Reid Gardner Station,United States,636.8,5.6433603515625,0.0,56.73287546143153,0.2651166589480814,True,True,powerplant_polygon_proxy
+L100000104049,Merrimack Station,United States,459.20000000000005,3.70751953125,0.0,16.91243242420028,0.20931762271595608,True,True,powerplant_polygon_proxy
+L100000104050,Schiller Station,United States,135.0,3.755759765625,0.0,3.005064472937995,0.6856650249381041,True,True,powerplant_polygon_proxy
+L100000104051,Chambers Cogeneration power station,United States,285.0,4.06704052734375,0.0,7.997209520940907,2.42152644786606,True,True,capacity_bin_area_imputation
+L100000104052,Deepwater Generating Station,United States,82.0,4.06704052734375,0.0,8.006573956345388,1.017098117680816,True,True,capacity_bin_area_imputation
+L100000104053,England Generating Station,United States,299.2,4.05983935546875,0.0,77.00357154016244,15.309004543278153,True,True,capacity_bin_area_imputation
+L100000104054,Hudson Generating Station,United States,660.0,3.9206396484375,0.0,3.1784534430981513,0.23498556881964047,True,True,capacity_bin_area_imputation
+L100000104055,Logan Generating Plant,United States,242.3,4.06704052734375,0.0,12.861112700216056,3.67469278961417,True,True,powerplant_polygon_proxy
+L100000104056,Mercer Generating Station,United States,652.8,3.9206396484375,0.0,16.212541902930504,0.2466104153325367,True,True,capacity_bin_area_imputation
+L100000104059,Escalante Generating Station,United States,257.0,5.52719970703125,0.0,134.6419282095263,21.288453087898013,True,True,capacity_bin_area_imputation
+L100000104061,San Juan Generating Station,United States,1848.0,5.53751953125,0.0,248.86091549752558,0.38877919572406594,True,True,capacity_bin_area_imputation
+L100000104062,Cayuga power station (New York),United States,327.2,3.6156005859375,0.0,26.587195909970145,52.72791786509605,True,False,capacity_bin_area_imputation
+L100000104063,AES Greenidge power station,United States,165.0,3.6156005859375,0.0,0.024978524889572314,52.19126585449993,True,False,powerplant_polygon_proxy
+L100000104064,Somerset Generation Plant,United States,685.0,3.58607958984375,0.0,23.81194736679766,23.820753983368565,True,True,capacity_bin_area_imputation
+L100000104065,AES Westover power station,United States,118.8,3.66216064453125,0.029818115525769535,5.520952045593573,0.13038840346208821,True,True,powerplant_polygon_proxy
+L100000104066,Black River Generating Facility,United States,55.5,3.59448046875,0.0,13.285596434791945,44.13271147075382,True,False,capacity_bin_area_imputation
+L100000104067,Danskammer Generating Station,United States,386.5,3.870240234375,0.0,7.600893345366367,1.085742350411319,True,True,powerplant_polygon_proxy
+L100000104068,Dunkirk Steam Station,United States,627.2,3.64704052734375,0.0,56.865916797302624,0.18692678369774268,True,True,capacity_bin_area_imputation
+L100000104069,Huntley power station,United States,780.0,3.58751953125,0.0,9.786965654944542,0.2766599580350719,True,True,powerplant_polygon_proxy
+L100000104070,Trigen Syracuse Plant,United States,90.6,3.58848046875,0.0,5.001892893394863,6.98201456165569,True,True,powerplant_polygon_proxy
+L100000104071,Asheville Plant,United States,413.6,4.386,0.0,2.217424216983838,0.060766303249397226,True,True,powerplant_polygon_proxy
+L100000104073,Buck Steam Station,United States,370.0,4.4723994140625,0.0,32.11865631224744,0.10495444179807045,True,True,powerplant_polygon_proxy
+L100000104074,Cape Fear Steam Plant,United States,328.5,4.44383935546875,0.0,30.683518724905603,0.17895467438789125,True,True,capacity_bin_area_imputation
+L100000104076,Dan River Steam Station,United States,290.0,4.3351201171875,0.0,88.34497042050965,0.12707325357892027,True,True,powerplant_polygon_proxy
+L100000104077,Edgecombe Genco,United States,114.8,4.35,0.0,56.18609926315943,0.18198648530628292,True,True,industrial_polygon_proxy
+L100000104078,Elizabethtown Power Plant,United States,34.7,4.51680029296875,0.0,111.61889563344474,0.05339481625019809,True,True,capacity_bin_area_imputation
+L100000104079,G.G. Allen Steam Plant,United States,1155.0,4.440720703125,0.0,6.35898964187423,0.2235591990695329,True,True,capacity_bin_area_imputation
+L100000104080,Lee Steam Plant,United States,432.5,4.4723994140625,0.0,55.547624320302326,0.1469769445391537,True,True,powerplant_polygon_proxy
+L100000104081,Lumberton Power Plant,United States,34.7,4.51680029296875,0.0,101.91197887998804,0.03570043913016318,True,True,powerplant_polygon_proxy
+L100000104084,Riverbend Steam Station,United States,466.0,4.4723994140625,0.0,18.66734365905277,0.21800727239780987,True,True,capacity_bin_area_imputation
+L100000104085,Roanoke Valley Energy Facility,United States,240.10000000000002,4.35,0.0,72.70245524849408,6.440461398436349,True,True,industrial_polygon_proxy
+L100000104087,Sutton Steam Plant,United States,671.6,4.595279296875,0.0,111.10512078450691,0.1820751163383153,True,True,powerplant_polygon_proxy
+L100000104088,Weatherspoon Plant,United States,165.5,4.51680029296875,0.0,101.75882473504545,0.11101418312935206,True,True,powerplant_polygon_proxy
+L100000104092,Heskett Station,United States,115.0,4.02695947265625,0.0,7.928908218569709,0.17215901313159096,True,True,powerplant_polygon_proxy
+L100000104096,Spiritwood Industrial Park,United States,106.2,4.014720703125,0.0,17.571410095699363,14.866980155861054,True,True,powerplant_polygon_proxy
+L100000104097,Stanton Station,United States,190.2,3.9448798828125,0.0,63.797860082892726,0.1191315277890515,True,True,powerplant_polygon_proxy
+L100000104098,Ashtabula power station,United States,440.0,3.63480029296875,0.0,73.2281726214986,0.2943931141353987,True,True,powerplant_polygon_proxy
+L100000104099,Avon Lake power station,United States,766.0,3.684,0.0,22.111334783432685,0.2778249283805743,True,True,capacity_bin_area_imputation
+L100000104100,Bay Shore Plant,United States,639.4,3.83568017578125,0.0,20.326679526758376,0.22103236472039423,True,True,powerplant_polygon_proxy
+L100000104101,Beckjord Generating Station,United States,1221.3,4.0583994140625,0.0,21.599652360188063,0.16742067221484722,True,True,capacity_bin_area_imputation
+L100000104102,Burger Plant,United States,415.79999999999995,3.85056005859375,0.0,77.39751849281566,7.220540348897229,True,True,industrial_polygon_proxy
+L100000104104,Chillicothe Paper Power Plant,United States,31.0,3.924,0.0,50.97460955487997,2.194839957214877,True,True,powerplant_polygon_proxy
+L100000104105,Conesville Power Plant,United States,2174.8,3.798240234375,0.0,71.40960474222953,2.6961038247723477,True,True,capacity_bin_area_imputation
+L100000104106,Eastlake Power Plant,United States,1257.0,3.6271201171875,0.0,18.439470599018406,0.3511432342391408,True,True,capacity_bin_area_imputation
+L100000104108,Hamilton Municipal Electric Plant,United States,50.6,3.98519970703125,0.0,2.791078964828287,0.15069187486927774,True,True,industrial_polygon_proxy
+L100000104109,Hutchings Station,United States,414.0,3.98519970703125,0.0,5.199647375829503,15.698793067653543,True,True,powerplant_polygon_proxy
+L100000104110,Killen Generating Station,United States,660.6,4.019759765625,0.0,98.70779114719934,0.43588759389288845,True,True,capacity_bin_area_imputation
+L100000104112,Lake Shore Plant,United States,256.0,3.6271201171875,0.0,3.6413064036782328,6.467172976472595,True,True,powerplant_polygon_proxy
+L100000104114,Muskingum River Plant,United States,1529.3999999999999,3.8913603515625,0.0,87.43526859891459,6.865831508731226,True,True,capacity_bin_area_imputation
+L100000104115,Niles Plant,United States,265.6,3.63480029296875,0.0,9.255595062523778,0.3205758449409173,True,True,industrial_polygon_proxy
+L100000104116,Picway Power Plant,United States,106.3,3.9863994140625,0.0,6.272776990404726,1.902970486140105,True,True,capacity_bin_area_imputation
+L100000104117,Richard H. Gorsuch Generating Station,United States,200.0,3.8913603515625,0.0,107.87776993533615,18.24119638475685,True,True,capacity_bin_area_imputation
+L100000104118,Sammis Plant,United States,2455.6000000000004,3.762720703125,0.0,38.364191125007075,5.629416695942795,True,True,capacity_bin_area_imputation
+L100000104119,Stuart Generating Station,United States,2440.8,4.019759765625,0.0,87.1722953483262,0.3746069140980748,True,True,industrial_polygon_proxy
+L100000104120,Zimmer Generating Station,United States,1425.6,4.0583994140625,0.0,35.18652733135941,4.055138105173714,True,True,capacity_bin_area_imputation
+L100000104125,Fort James Muskogee Mill Power Plant,United States,91.0,4.50192041015625,0.0,26.31036076927645,2.586725784015058,True,True,powerplant_polygon_proxy
+L100000104128,Boardman Plant,United States,642.2,4.21992041015625,0.0,2.313568093144184,1.84449109367093,True,True,powerplant_polygon_proxy
+L100000104129,Armstrong power station,United States,326.4,3.720720703125,0.0,24.349128186079458,0.1379406580833717,True,True,industrial_polygon_proxy
+L100000104130,Beaver Valley Generation Plant,United States,149.0,3.762720703125,0.0,27.420499357590167,1.2415054615085388,True,True,powerplant_polygon_proxy
+L100000104132,Bruce Mansfield power station,United States,2741.1000000000004,3.762720703125,0.0,27.81490350396515,7.3907645131183966,True,True,powerplant_polygon_proxy
+L100000104134,Kimberly-Clark Chester Power Plant,United States,67.0,4.06704052734375,0.0,14.012338056593023,2.9350934787845686,True,True,powerplant_polygon_proxy
+L100000104135,Cheswick Power Station,United States,637.0,3.720720703125,0.0,7.396976303542241,1.1038196263271822,True,True,powerplant_polygon_proxy
+L100000104138,Cromby Generating Station,United States,188.0,3.85631982421875,0.0,4.198816569260532,8.900543707231325,True,True,capacity_bin_area_imputation
+L100000104140,Eddystone Generating Station,United States,707.2,4.06704052734375,0.0,11.308258858799778,3.8658290855423316,True,True,powerplant_polygon_proxy
+L100000104141,Elrama Power Plant,United States,510.0,3.720720703125,0.0,19.67411895891058,17.03475034026787,True,True,capacity_bin_area_imputation
+L100000104144,Hatfields Ferry power station,United States,1728.0,3.786720703125,0.0,63.29938210887801,14.582364999075356,True,True,powerplant_polygon_proxy
+L100000104145,Homer City Generating Station,United States,2012.0,3.720720703125,0.0,37.55564358752496,9.396854752104284,True,True,capacity_bin_area_imputation
+L100000104146,Hunlock Power Station,United States,49.9,3.70607958984375,0.0,14.45532393218133,13.090953141298389,True,True,powerplant_polygon_proxy
+L100000104149,Kline Cogeneration Facility,United States,59.0,3.85631982421875,0.0,10.022416005870356,25.993693777711655,True,True,powerplant_polygon_proxy
+L100000104150,Mitchell Power Station (Pennsylvania),United States,299.2,3.720720703125,0.0,22.816321084892827,20.6490514499756,True,True,capacity_bin_area_imputation
+L100000104151,Montour Steam Station,United States,1757.9,3.70607958984375,0.0,43.059720524767926,19.147129395836334,True,True,capacity_bin_area_imputation
+L100000104153,New Castle Plant,United States,348.0,3.762720703125,0.0,24.969627758679902,8.366941550993877,True,True,powerplant_polygon_proxy
+L100000104156,Piney Creek Power Plant,United States,36.2,3.62880029296875,0.0,32.560453640554705,5.239719848816144,True,True,capacity_bin_area_imputation
+L100000104157,Portland Generating Station,United States,427.0,3.85631982421875,0.0,31.868422924817587,12.401555669193629,True,True,powerplant_polygon_proxy
+L100000104161,Shawville Generating Station,United States,625.0,3.618,0.0,23.89285473130152,16.988351043566563,True,True,capacity_bin_area_imputation
+L100000104164,Sunbury Steam Station,United States,437.9,3.85848046875,0.0,62.67243505337516,0.35385479226406624,True,True,powerplant_polygon_proxy
+L100000104165,Titus Generating Station,United States,225.0,3.85631982421875,0.0,8.590522798185278,4.798863674469053,True,True,powerplant_polygon_proxy
+L100000104167,Frackville Power Plant,United States,48.0,3.85848046875,0.0,27.92140087804149,32.73871393817883,True,False,powerplant_polygon_proxy
+L100000104169,Canadys Station,United States,489.6,4.644,0.0,49.87989707435337,0.17751695466805073,True,True,capacity_bin_area_imputation
+L100000104170,Kapstone Power Plant,United States,99.3,4.7003994140625,0.0,14.55172508995515,4.959790772130072,True,True,capacity_bin_area_imputation
+L100000104173,WestRock Florence Power Plant,United States,79.1,4.5508798828125,0.0,77.87126860944511,16.62447399169542,True,True,capacity_bin_area_imputation
+L100000104174,Grainger Generating Station,United States,170.0,4.61880029296875,0.0,19.568725634579653,2.8552760282643295,True,True,capacity_bin_area_imputation
+L100000104175,H.B. Robinson Steam power station,United States,206.6,4.559759765625,0.0,92.70417003917584,0.18478308952256245,True,True,powerplant_polygon_proxy
+L100000104176,Jefferies Generating Station,United States,345.6,4.61880029296875,0.0,20.481171002749257,0.2027396486827869,True,True,capacity_bin_area_imputation
+L100000104177,McMeekin Station,United States,293.6,4.5386396484375,0.0,18.77371800455062,0.24331717774695943,True,True,powerplant_polygon_proxy
+L100000104178,Urquhart Station,United States,250.0,4.63031982421875,0.0,22.93231069985315,0.1953204805755078,True,True,powerplant_polygon_proxy
+L100000104179,W.S. Lee Steam Station,United States,355.0,4.59192041015625,0.0,24.138945419790655,0.08450045641768303,True,True,powerplant_polygon_proxy
+L100000104184,Allen Fossil Plant,United States,990.0,4.45056005859375,0.0,1.7267315775742367,0.1741553823201501,True,True,powerplant_polygon_proxy
+L100000104185,Bull Run Fossil Plant,United States,950.0,4.17504052734375,0.0,17.20200119423764,0.27630848269847963,True,True,capacity_bin_area_imputation
+L100000104188,John Sevier Fossil Plant,United States,800.0,4.224,0.0,37.371152283252336,0.23300600952814468,True,True,powerplant_polygon_proxy
+L100000104189,Johnsonville Fossil Plant,United States,1485.2,4.247759765625,0.0,44.20712936024497,0.9434834184064217,True,True,powerplant_polygon_proxy
+L100000104191,Watts Bar Fossil Plant,United States,240.0,4.31951953125,0.0,53.1772833509658,0.9934317266557896,True,True,powerplant_polygon_proxy
+L100000104192,Big Brown Steam Electric Station,United States,1186.8,4.73351953125,0.0,46.431462210593786,0.24627927917756076,True,True,capacity_bin_area_imputation
+L100000104193,Celanese power station,United States,37.0,4.64783935546875,0.0,14.736230816696654,13.840961613327043,True,True,capacity_bin_area_imputation
+L100000104198,Gibbons Creek Steam Station,United States,453.5,4.73951953125,0.0,19.758590365228194,0.41085202059710124,True,True,capacity_bin_area_imputation
+L100000104199,Harrington Station,United States,1080.0,5.22456005859375,0.0,13.342944955309694,8.506226633950803,True,True,powerplant_polygon_proxy
+L100000104201,J.T. Deely Station,United States,932.0,4.8388798828125,0.0,7.032444010237093,0.35079246745506704,True,True,powerplant_polygon_proxy
+L100000104205,Monticello Steam Station,United States,1980.0,4.5866396484375,0.0,99.56159815713734,7.6747062827866745,True,True,capacity_bin_area_imputation
+L100000104207,Oklaunion power station,United States,720.0,5.05656005859375,0.0,0.1290058072267838,0.45609719932942094,True,True,capacity_bin_area_imputation
+L100000104209,Hallsville Natural Gas Plant,United States,720.8,4.58807958984375,0.0,69.15145238055358,0.6451055385222766,True,True,capacity_bin_area_imputation
+L100000104212,Sandow power station,United States,1615.1,4.812240234375,0.0,1.9642027868912004,0.5764386083555647,True,True,capacity_bin_area_imputation
+L100000104221,Carbon Power Plant,United States,188.6,5.0603994140625,0.0,96.32603705435287,0.18152868286203944,True,True,capacity_bin_area_imputation
+L100000104228,Utah Smelter Power Plant,United States,132.0,4.800720703125,0.0,17.957152839971396,13.385823054517859,True,True,capacity_bin_area_imputation
+L100000104229,Altavista Power Station,United States,71.0,4.218,0.0,35.00224205271347,1.378156816963942,True,True,powerplant_polygon_proxy
+L100000104230,Birchwood Power Facility,United States,258.0,4.1196005859375,0.0,19.164746314244727,15.367702193724286,True,True,industrial_polygon_proxy
+L100000104231,Bremo Bluff Power Station,United States,254.0,4.27895947265625,0.0,63.15930730321285,0.5038878577054984,True,True,powerplant_polygon_proxy
+L100000104232,Chesapeake Energy Center,United States,650.0,4.35168017578125,0.0,11.685092113033466,0.21578412391560148,True,True,powerplant_polygon_proxy
+L100000104233,Chesterfield power station,United States,1352.9,4.2686396484375,0.0,5.108027061062885,0.3393629467395319,True,True,capacity_bin_area_imputation
+L100000104234,Clinch River Plant,United States,712.5,4.224,0.0,59.03758164906273,0.3529969103910592,True,True,powerplant_polygon_proxy
+L100000104236,Spruance power station,United States,229.6,4.2686396484375,0.0,13.713194276156297,6.30990809437505,True,True,powerplant_polygon_proxy
+L100000104237,Cogentrix Portsmouth Facility,United States,114.0,4.35168017578125,0.0,10.444049439386637,2.196344287650393,True,True,capacity_bin_area_imputation
+L100000104239,Glen Lyn Plant,United States,337.5,4.11216064453125,0.0,43.96465362004746,0.177861607577174,True,True,capacity_bin_area_imputation
+L100000104240,Hopewell Power Station,United States,71.1,4.2686396484375,0.0,7.751113814651636,0.8414408770652373,True,True,powerplant_polygon_proxy
+L100000104241,James River Cogeneration Plant,United States,114.8,4.2686396484375,0.0,8.76066063803624,1.232468624417193,True,True,powerplant_polygon_proxy
+L100000104242,Mecklenburg power station,United States,139.8,4.373279296875,0.0,16.32231432892774,20.43518408272593,True,True,capacity_bin_area_imputation
+L100000104243,Potomac River Generating Station,United States,514.0,4.1196005859375,0.0,9.203926959552536,1.3709074278462556,True,True,capacity_bin_area_imputation
+L100000104244,Southampton Power Station,United States,71.1,4.35168017578125,0.0,71.57145602999279,37.52926977645986,True,False,powerplant_polygon_proxy
+L100000104246,Yorktown power station,United States,375.0,4.30704052734375,0.0,43.09008779118611,0.27218738533436104,True,True,capacity_bin_area_imputation
+L100000104247,Centralia Power Plant,United States,730.0,3.46631982421875,0.0,27.151827867182202,0.5859002353617125,True,True,powerplant_polygon_proxy
+L100000104248,Albright power station,United States,278.3,3.786720703125,0.0,59.18438995431854,10.390633301575335,True,True,capacity_bin_area_imputation
+L100000104253,Kammer Plant,United States,712.5,3.85056005859375,0.0,78.1315032229999,0.2121704866909761,True,True,powerplant_polygon_proxy
+L100000104254,Kanawha River Plant,United States,439.2,3.942240234375,0.0,25.04270312007739,0.2882975710284539,True,True,capacity_bin_area_imputation
+L100000104257,Morgantown Energy Facility (WV),United States,68.9,3.786720703125,0.0,48.316212413549316,9.003019506593859,True,True,powerplant_polygon_proxy
+L100000104260,North Branch Station,United States,80.0,3.786720703125,0.0,80.85134855845922,8.2906908630905,True,True,industrial_polygon_proxy
+L100000104261,Philip Sporn Power Plant,United States,1105.5,3.942240234375,0.0,70.53144921880182,1.0935749426206496,True,True,powerplant_polygon_proxy
+L100000104263,PPG Natrium Plant,United States,82.0,3.85056005859375,0.0,72.34906304213733,10.52816224965055,True,True,powerplant_polygon_proxy
+L100000104264,Rivesville power station,United States,109.8,3.85056005859375,0.0,31.39605128024648,0.11330140575496779,True,True,capacity_bin_area_imputation
+L100000104265,Willow Island power station,United States,213.2,3.8913603515625,0.0,88.75271124253612,2.799452295373658,True,True,powerplant_polygon_proxy
+L100000104266,Alma Station,United States,136.0,3.858240234375,0.0,53.880253863805194,0.17593355050645013,True,True,capacity_bin_area_imputation
+L100000104267,Blount Street Station,United States,135.0,3.851759765625,0.0,1.1512082469845493,13.335878815458216,True,True,powerplant_polygon_proxy
+L100000104270,Genoa Station,United States,345.6,3.8856005859375,0.0,111.2740740921821,0.3212239632307553,True,True,capacity_bin_area_imputation
+L100000104273,Nelson Dewey Generating Station,United States,227.2,3.96431982421875,0.0,41.058649634389546,0.14195338862522547,True,True,capacity_bin_area_imputation
+L100000104275,Pleasant Prairie Power Plant,United States,1233.2,3.6746396484375,0.0,15.050215010431955,0.43845354752005383,True,True,industrial_polygon_proxy
+L100000104276,Pulliam Power Plant,United States,411.0,3.80856005859375,0.0,12.871700733282195,5.969676577513796,True,True,capacity_bin_area_imputation
+L100000104278,Stoneman Generating Station,United States,35.0,3.9326396484375,0.0,38.52001307261633,0.13086654286333846,True,True,capacity_bin_area_imputation
+L100000104279,Valley Power Plant,United States,272.0,3.67151953125,0.0,1.68350581155719,10.564444751086489,True,True,powerplant_polygon_proxy
+L100000104285,Naughton Power Plant,United States,832.0,4.76183935546875,0.0,85.24192545889336,19.575482277014917,True,True,powerplant_polygon_proxy
+L100000104408,Weishui power station,China,110.0,4.08695947265625,0.0,49.03472726098833,21.547460746491215,True,True,powerplant_polygon_proxy
+L100000104410,Tangshan New Area Cogen power station,China,105.0,3.9696005859375,0.0,74.91528347161909,7.494274830293547,True,True,capacity_bin_area_imputation
+L100000104415,Henan Yaneng Tianyuan power station,China,110.0,3.83831982421875,0.0,114.41090125569976,3.5189098148584743,True,True,capacity_bin_area_imputation
+L100000104423,Yanggu cogen power station,China,120.0,3.85056005859375,0.0,110.90336845203083,20.45748673192933,True,True,powerplant_polygon_proxy
+L100000104426,Nanjing Xiexin power station,China,110.0,3.59616064453125,0.0,9.257361474486101,4.172590789864003,True,True,powerplant_polygon_proxy
+L100000104427,Dagang Oilfield captive power station,China,50.0,3.9748798828125,0.0,32.028102803904595,12.020149777975142,True,True,capacity_bin_area_imputation
+L100000104429,Zhangjiagang Huaxing power station,China,270.0,3.62783935546875,0.0,64.59448352254508,4.9749577134409275,True,True,powerplant_polygon_proxy
+L100000104430,Wanjie Gaoke Boshan cogen power station,China,70.0,3.91392041015625,0.0,82.23528655739794,14.258184947528465,True,True,powerplant_polygon_proxy
+L100000104441,Irkutsk-9 Station 1 power station,Russia,30.0,3.36216064453125,0.0,439.5166061357933,1.1177055069436772,False,False,powerplant_polygon_proxy
+L100000104452,Yuzhno-Sakhalinskaya-1 power station,Russia,225.0,3.14016064453125,0.0,9.92091828632034,5.955391884477199,True,True,capacity_bin_area_imputation
+L100000104461,Quzhai Cogen power station,China,100.0,4.08695947265625,0.0,69.49344051123832,3.2334347059154545,True,True,powerplant_polygon_proxy
+L100000104466,Xinzhuang power station,China,100.0,4.72919970703125,0.0,462.7147371543055,29.764306579729897,False,False,capacity_bin_area_imputation
+L100000104468,Panzhihua Hemenkou power station,China,475.0,4.72919970703125,0.0,449.84409629336653,13.250209460352334,False,False,capacity_bin_area_imputation
+L100000104490,Baikal power station,Russia,49.0,3.3206396484375,0.0,556.2428935968744,74.88667724351257,False,False,powerplant_polygon_proxy
+L100000104494,Kumertau CHP power station,Russia,120.0,3.45768017578125,0.0,340.0996237308307,0.21960077453594584,False,False,powerplant_polygon_proxy
+L100000104495,Magnitogorskaya CHP power station,Russia,300.0,3.29831982421875,0.0,394.9444810335249,0.19548120648753686,False,False,powerplant_polygon_proxy
+L100000104501,Shandong Senyuan captive power station,China,50.0,3.77256005859375,0.0,70.45341330464676,10.935577634060387,True,True,capacity_bin_area_imputation
+L100000104502,Shandong Xinlai Soybeans Biotech captive power station,China,40.0,3.863279296875,0.0,128.9568494908384,17.197747165326167,True,True,powerplant_polygon_proxy
+L100000104507,Shaan County cogen power station,China,110.0,3.83831982421875,0.0,120.05701231571929,2.225303069126688,True,True,capacity_bin_area_imputation
+L100000104508,Shaan County Tiancheng Chemical Industry power station,China,50.0,3.83831982421875,0.0,84.8248983639262,2.4777961761453637,True,True,capacity_bin_area_imputation
+L100000104518,Shaanxi Yulin Kaiyue Coal Chemical power station,China,50.0,4.66704052734375,0.0,157.6700823098342,11.545001892900533,True,True,powerplant_polygon_proxy
+L100000104519,Shenmu Derun power station,China,60.0,4.607759765625,0.0,74.4953471874931,43.8416607932239,True,False,powerplant_polygon_proxy
+L100000104524,Yulin Jinlong Cogen power station,China,100.0,4.66704052734375,0.0,155.23786901566453,30.266583239806742,True,False,powerplant_polygon_proxy
+L100000104534,Bijao Power Station,Honduras,70.0,4.91519970703125,0.0,261.9510923546364,4.0227440106531045,True,True,powerplant_polygon_proxy
+L100000104549,Bahía las Minas power station,Panama,120.0,4.45319970703125,0.0,52.21222295929074,30.20926194640335,True,False,powerplant_polygon_proxy
+L100000104552,Thunder Bay power station,Canada,320.0,3.42743994140625,0.0,146.6571142231308,7.249044553966752,True,True,capacity_bin_area_imputation
+L100000104556,Shimonoseki power station,Japan,175.0,3.7116005859375,0.0,23.88036604774076,0.10733752547607063,True,True,powerplant_polygon_proxy
+L100000104557,Toyohashi Akemi power station,Japan,147.0,4.0893603515625,0.0,62.76629449467342,7.235135771661615,True,True,powerplant_polygon_proxy
+L100000104559,Almaty-1 power station,Kazakhstan,120.0,4.31016064453125,0.0,3.1899894995194766,10.484544886257481,True,True,powerplant_polygon_proxy
+L100000104586,Anhui Xinyuan power station,China,30.0,3.641759765625,0.0,138.3150065551001,6.69699315958672,True,True,powerplant_polygon_proxy
+L100000104589,Zhenxing Captive power station,China,120.0,3.97607958984375,0.0,201.33277269910886,28.157736631065283,True,True,capacity_bin_area_imputation
+L100000104600,Cambria Cogeneration Facility,United States,98.0,3.71951953125,0.0,5.127797580787744,19.762243929011884,True,True,capacity_bin_area_imputation
+L100000104612,Charqueadas power station,Brazil,72.0,4.51943994140625,0.0,38.27891977867347,2.379665436188702,True,True,capacity_bin_area_imputation
+L100000104631,Linqing Yunhe cogen power station,China,48.0,3.85056005859375,0.0,162.5127269838349,27.0846953153008,True,True,capacity_bin_area_imputation
+L100000104632,Laoling Leyuan cogen power station,China,30.0,3.9263994140625,0.0,2.7813313829147788,29.96950005254134,True,True,powerplant_polygon_proxy
+L100000104638,Dongming Petrochemical Group captive power station,China,30.0,3.77256005859375,0.0,37.44200308328931,13.4475531202521,True,True,powerplant_polygon_proxy
+L100000104645,Shandong Ruihe Industrial Co power station,China,60.0,3.906,0.0,93.02640648785061,8.68783554529014,True,True,powerplant_polygon_proxy
+L100000104646,Shandong Port Public Heat Supply power station,China,195.0,3.9263994140625,0.0,80.90544625810374,19.678071220519044,True,True,capacity_bin_area_imputation
+L100000104659,Yantai Dongyuan cogen power station,China,60.0,3.8853603515625,0.0,13.374890532816778,5.947166162760501,True,True,powerplant_polygon_proxy
+L100000104662,Yanggu Senquan cogen power station,China,60.0,3.85056005859375,0.0,104.81948225107391,10.94473329449112,True,True,powerplant_polygon_proxy
+L100000104666,Chengdu power station,China,200.0,3.149279296875,0.0,30.303016571524704,3.4004682766053733,True,True,industrial_polygon_proxy
+L100000104676,AES Hickling power station,United States,86.5,3.6156005859375,0.0,61.71379876197779,17.47828187109936,True,True,capacity_bin_area_imputation
+L100000104677,AES Jennison power station,United States,75.0,3.66216064453125,0.0,40.45331406166432,39.62545029237146,True,False,capacity_bin_area_imputation
+L100000104678,Arkwright power station,United States,181.3,4.6473603515625,0.0,75.0720299418202,1.0624444796716361,True,True,capacity_bin_area_imputation
+L100000104679,Bayside Gannon power station,United States,1301.9,5.117759765625,0.0,5.718174758085888,1.4076000119317922,True,True,capacity_bin_area_imputation
+L100000104684,Henderson One power station,United States,32.3,4.18631982421875,0.0,20.65360605061362,13.207223462273662,True,True,capacity_bin_area_imputation
+L100000104685,High Bridge power station,United States,267.0,3.85943994140625,0.0,5.346275676938419,0.1816679933099503,True,True,powerplant_polygon_proxy
+L100000104689,Lakeside power station,United States,75.0,4.11095947265625,0.0,109.09089367989652,0.17188315123253595,True,True,powerplant_polygon_proxy
+L100000104690,Lovett power station,United States,380.1,3.870240234375,0.0,20.655845875972194,2.8098501320206477,True,True,capacity_bin_area_imputation
+L100000104691,Martins Creek power station,United States,312.6,3.85631982421875,0.0,26.414029113446446,0.44442247304993215,True,True,powerplant_polygon_proxy
+L100000104692,Mohave (NV) power station,United States,1636.2,5.74295947265625,0.0,108.28368367122101,17.593140811807114,True,True,capacity_bin_area_imputation
+L100000104693,Port Washington power station,United States,320.0,3.67151953125,0.0,28.34684823974102,7.3157229944899,True,True,powerplant_polygon_proxy
+L100000104694,Riverside (MN) power station,United States,403.9,3.79968017578125,0.0,2.932493490388632,0.3841148676337144,True,True,powerplant_polygon_proxy
+L100000104695,Russell power station,United States,252.6,3.564,0.0,11.395245212811561,18.52589994079356,True,True,capacity_bin_area_imputation
+L100000104698,Tobaccoville power station,United States,80.0,4.3048798828125,0.0,86.1223941977958,5.416870319963428,True,True,capacity_bin_area_imputation
+L100000104699,Warren Generating power station,United States,84.0,3.62880029296875,0.0,81.36993760395967,14.252399994471489,True,True,powerplant_polygon_proxy
+L100000104701,Aschaffenburg power station,Germany,300.0,3.17280029296875,0.0,8.143375150615869,0.5269215692011822,True,True,capacity_bin_area_imputation
+L100000104703,Banhida-II power station,Hungary,100.0,3.47880029296875,0.0,41.40605295310496,10.531572153456528,True,True,capacity_bin_area_imputation
+L100000104708,Loire-Sur-Rhone power station,France,250.0,3.74448046875,0.0,41.71854076988122,0.7456575872503127,True,True,powerplant_polygon_proxy
+L100000104712,Rodenhuize power station,Belgium,133.0,3.1283994140625,0.0,8.326109224337186,0.2212841119368833,True,True,powerplant_polygon_proxy
+L100000104713,Schelle power station,Belgium,272.0,3.02568017578125,0.0,6.5165212938211,2.7301155295202686,True,True,capacity_bin_area_imputation
+L100000104714,Schwandorf power station,Germany,300.0,3.108,0.0,29.60104433438931,0.7299960605116906,True,True,capacity_bin_area_imputation
+L100000104715,Vaires power station,France,480.0,3.3146396484375,0.0,4.217859618211576,0.09394960323193086,True,True,powerplant_polygon_proxy
+L100000104716,Wehrden power station,Germany,110.0,3.15192041015625,0.0,8.918176064096755,1.8487911004234423,True,True,capacity_bin_area_imputation
+L100000104720,Franken power station,Germany,412.0,3.138240234375,0.0,3.1959572347447556,0.15942137166799122,True,True,powerplant_polygon_proxy
+L100000104723,Pietrafitta power station,Italy,68.0,4.248240234375,0.0,14.614699690507,0.10986529888588033,True,True,powerplant_polygon_proxy
+L100000104726,Swanbank-A power station,Australia,396.0,5.21183935546875,0.0,8.767770595783205,0.800641435547147,True,True,powerplant_polygon_proxy
+L100000104728,Isogo power station (original),Japan,530.0,3.887279296875,0.0,16.26454065064857,3.4990908576867352,True,True,powerplant_polygon_proxy
+L100000104729,Omura power station,Japan,222.0,3.9148798828125,0.0,64.15004313198108,15.539526350071883,True,True,capacity_bin_area_imputation
+L100000104730,Sendai Tohoku power station,Japan,525.0,3.61343994140625,0.0,18.374112874917433,5.286058539238422,True,True,powerplant_polygon_proxy
+L100000104731,Rengo Kanazu Mill power station,Japan,37.8,3.55751953125,0.0,130.2370956239397,4.154364138792862,True,True,capacity_bin_area_imputation
+L100000104737,Lakeview Generating Station,Canada,2400.0,3.65183935546875,0.0,3.5660584774936894,3.142577626856109,True,True,industrial_polygon_proxy
+L100000104750,Bongaigaon power station (Retired),India,1000.0,4.27007958984375,0.0,106.53931993472314,2.280058323797328,True,True,powerplant_polygon_proxy
+L100000104751,Indraprastha power station,India,284.1,4.89,0.0,3.698630864076312,4.067598252726899,True,True,powerplant_polygon_proxy
+L100000104752,Mulajore power station,India,150.0,4.572240234375,0.0,25.861080915797537,16.95220393376782,True,True,powerplant_polygon_proxy
+L100000104768,Yangshupu power station,China,250.0,3.743279296875,0.0,1.2200838552688578,3.504266703286963,True,True,industrial_polygon_proxy
+L100000104772,Chelyabinsk CHP-1 power station,Russia,250.0,3.0153603515625,0.0,194.97430741165425,0.22079718296749062,True,True,powerplant_polygon_proxy
+L100000104810,Shantou Wanfeng power station,China,120.0,4.0823994140625,0.0,182.46038352310367,4.308790927259861,True,True,powerplant_polygon_proxy
+L100000104838,Chelyabinsk CHP-2 power station,Russia,320.0,3.0153603515625,0.0,193.07152736902032,0.04494965408319954,True,True,powerplant_polygon_proxy
+L100000104842,KEPCO Gunsan power station,South Korea,75.0,3.86351953125,0.0,72.17888122679591,8.987599649138739,True,True,powerplant_polygon_proxy
+L100000104865,Weifang Huawei cogen power station,China,70.0,4.02431982421875,0.0,9.110616361460837,4.614794958338558,True,True,capacity_bin_area_imputation
+L100000104891,Xinwen Peak cogen power station,China,120.0,3.89856005859375,0.0,34.781725879849965,15.199590910569896,True,True,powerplant_polygon_proxy
+L100000104892,Guangzhou Yuancun cogen power station,China,100.0,3.76583935546875,0.0,1.2390274285544234,2.0500126977323947,True,True,capacity_bin_area_imputation
+L100000104895,Yitong Boyuan power station,China,30.0,3.966,0.0,51.454310821253635,21.738905742661668,True,True,powerplant_polygon_proxy
+L100000104901,Shanxi Hongtong Huashi Cogen power station,China,100.0,4.24583935546875,0.0,136.45728564173598,25.158961542065445,True,True,powerplant_polygon_proxy
+L100000104920,Atikokan power station,Canada,230.0,3.47231982421875,0.0,227.44184915415255,10.159746648588062,True,True,powerplant_polygon_proxy
+L100000104931,Xinyang Pingqiao power station,China,355.0,3.55416064453125,0.0,180.42262187225242,3.409735868624154,True,True,powerplant_polygon_proxy
+L100000104960,Linzi cogen power station,China,50.0,3.906,0.0,81.70668602513196,2.249517203484485,True,True,powerplant_polygon_proxy
+L100000104969,Xing'an Copper-Zinc Smelter power station,China,100.0,4.37207958984375,0.0,393.3806603966406,10.074651185462839,False,False,capacity_bin_area_imputation
+L100000104978,Dongguan Jintian Paper Mill power station,China,42.0,3.76583935546875,0.0,16.627484856362578,6.615321870088511,True,True,capacity_bin_area_imputation
+L100000400436,Santa Barbara power station,Italy,250.0,4.03031982421875,0.0,29.509228274327395,0.09481284581990726,True,True,powerplant_polygon_proxy
+L100000400593,Tapada do Outeiro power station,Portugal,50.0,4.39319970703125,0.0,16.54903104473694,0.038818421166614055,True,True,powerplant_polygon_proxy
+L100000400680,Escatrón 3 power station,Spain,80.0,4.6291201171875,0.0,69.49852385337027,0.13525641185720805,True,True,powerplant_polygon_proxy
+L100000405135,Swanbank-E power station,Australia,500.0,5.21183935546875,0.0,8.767770595783205,0.800641435547147,True,True,powerplant_polygon_proxy
+L100001000153,Chandrapur (Assam) power station,India,60.0,4.38816064453125,0.0,13.385975937552777,10.384632491494314,True,True,capacity_bin_area_imputation

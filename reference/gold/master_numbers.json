@@ -1,0 +1,116 @@
+{
+  "baseline": "gold_v2_symmetric",
+  "abstract": {
+    "physical_gw": 5.0071557585,
+    "econ_gw": 2.4131867311,
+    "econ_co2_net_mt_yr": 1.306770583,
+    "physical_co2_net_mt_yr": 3.625137591,
+    "n_candidate": 1104,
+    "n_physical": 951,
+    "n_economic": 84
+  },
+  "wdpa": {
+    "denominator_raw_mw": 5344.309356576506,
+    "clipped_loss_fraction": 0.0630864674053658,
+    "whole_overlap_site_capacity_fraction": 0.1058382681218914,
+    "threshold": 0.1,
+    "decision": "exclude_direct_overlap"
+  },
+  "luc_global": [
+    {
+      "cohort": "clean",
+      "basis": "economic",
+      "scope": "all_positive",
+      "n_sites": 84,
+      "carbon_factor_missing_n": 0,
+      "country": "GLOBAL",
+      "country_n": 84,
+      "land_ha": 16343.349061445639,
+      "avoided_p10_mt": 1.1533519386836275,
+      "avoided_mean_mt": 2.7744114517905825,
+      "avoided_p90_mt": 4.919557580228636
+    },
+    {
+      "cohort": "clean",
+      "basis": "economic",
+      "scope": "it_le60",
+      "n_sites": 68,
+      "carbon_factor_missing_n": 0,
+      "country": "GLOBAL",
+      "country_n": 68,
+      "land_ha": 8802.502655890312,
+      "avoided_p10_mt": 0.7192852837490253,
+      "avoided_mean_mt": 1.6121210238137131,
+      "avoided_p90_mt": 2.62093444985186
+    },
+    {
+      "cohort": "clean",
+      "basis": "economic",
+      "scope": "grid_only_peak_le60",
+      "n_sites": 72,
+      "carbon_factor_missing_n": 0,
+      "country": "GLOBAL",
+      "country_n": 72,
+      "land_ha": 10385.481842372888,
+      "avoided_p10_mt": 0.8059366621027293,
+      "avoided_mean_mt": 1.755043023647605,
+      "avoided_p90_mt": 2.8459832391238282
+    },
+    {
+      "cohort": "clean",
+      "basis": "physical",
+      "scope": "all_positive",
+      "n_sites": 951,
+      "carbon_factor_missing_n": 0,
+      "country": "GLOBAL",
+      "country_n": 951,
+      "land_ha": 37749.763187522185,
+      "avoided_p10_mt": 3.1490319052783513,
+      "avoided_mean_mt": 6.4369454997783775,
+      "avoided_p90_mt": 10.220114231529276
+    },
+    {
+      "cohort": "clean",
+      "basis": "physical",
+      "scope": "it_le60",
+      "n_sites": 930,
+      "carbon_factor_missing_n": 0,
+      "country": "GLOBAL",
+      "country_n": 930,
+      "land_ha": 25309.9658749579,
+      "avoided_p10_mt": 2.0466139895309414,
+      "avoided_mean_mt": 4.30674549375642,
+      "avoided_p90_mt": 6.483896889473174
+    },
+    {
+      "cohort": "clean",
+      "basis": "physical",
+      "scope": "grid_only_peak_le60",
+      "n_sites": 936,
+      "carbon_factor_missing_n": 0,
+      "country": "GLOBAL",
+      "country_n": 936,
+      "land_ha": 27705.158520057368,
+      "avoided_p10_mt": 2.2521136934178827,
+      "avoided_mean_mt": 4.687574256013242,
+      "avoided_p90_mt": 7.0263466615666115
+    }
+  ],
+  "wp3_60grid": {
+    "max_temp_non_monotonic_drop_mw": 0.0,
+    "largest_site_drop_mw": 0.8475116024085452,
+    "min_physical_gw": 1.6630202444531053,
+    "max_physical_gw": 7.045436257378692,
+    "min_econ_gw": 0.8363295315705072,
+    "max_econ_gw": 2.8984588516201217
+  },
+  "wp2_archetypes": {
+    "grid_resolution_used": "837pt",
+    "dry_cooler_mode": "linear_6K_precool_ramp",
+    "recorded_lake_factorial_n": 80
+  },
+  "carbon_and_iea": {
+    "iea_growth_twh": 465.0,
+    "comparable_basis": "positive IT nameplate <=60 MW; 25 yr, 3% grid decarbonisation, 0.5% PV degradation"
+  }
+}

@@ -6,3 +6,6 @@ psutil>=5.9
 pyproj>=3.6
 shapely>=2.0
 matplotlib>=3.8
+PyYAML>=6
+scipy>=1.13
+Pillow>=10

@@ -1,0 +1,29 @@
+cohort,metric,term,variance_fraction
+clean,physical_gw,alpha,0.814652640698076
+clean,physical_gw,supply_c,0.00028229829574054474
+clean,physical_gw,slope_deg,0.171458185953496
+clean,physical_gw,alpha × supply_c,1.3787078494889564e-05
+clean,physical_gw,alpha × slope_deg,0.013588175420846288
+clean,physical_gw,supply_c × slope_deg,4.593327455258689e-06
+clean,physical_gw,alpha × supply_c × slope_deg,3.1922589074182976e-07
+clean,econ_gw,alpha,0.6377825153293722
+clean,econ_gw,supply_c,0.0005608674261038043
+clean,econ_gw,slope_deg,0.3519921393728629
+clean,econ_gw,alpha × supply_c,0.00010932492096330976
+clean,econ_gw,alpha × slope_deg,0.009535499095644032
+clean,econ_gw,supply_c × slope_deg,1.2139962135941022e-05
+clean,econ_gw,alpha × supply_c × slope_deg,7.513892918322441e-06
+mixed,physical_gw,alpha,0.7365053615663963
+mixed,physical_gw,supply_c,0.0011496318137228045
+mixed,physical_gw,slope_deg,0.2532388883930896
+mixed,physical_gw,alpha × supply_c,8.266846504655136e-06
+mixed,physical_gw,alpha × slope_deg,0.009074643822537915
+mixed,physical_gw,supply_c × slope_deg,2.1152566986045492e-05
+mixed,physical_gw,alpha × supply_c × slope_deg,2.054990762368192e-06
+mixed,econ_gw,alpha,0.5396359147470304
+mixed,econ_gw,supply_c,0.0019847901568747404
+mixed,econ_gw,slope_deg,0.44634270983138613
+mixed,econ_gw,alpha × supply_c,0.00026117463956681105
+mixed,econ_gw,alpha × slope_deg,0.011761521347166012
+mixed,econ_gw,supply_c × slope_deg,4.672469718284384e-06
+mixed,econ_gw,alpha × supply_c × slope_deg,9.216808257762576e-06

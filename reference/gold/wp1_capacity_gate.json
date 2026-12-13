@@ -1,0 +1,7 @@
+{
+  "denominator_raw_mw": 5344.309356576506,
+  "clipped_loss_fraction": 0.0630864674053658,
+  "whole_overlap_site_capacity_fraction": 0.1058382681218914,
+  "threshold": 0.1,
+  "decision": "exclude_direct_overlap"
+}

@@ -16,3 +16,18 @@ The files in this repository are prepared model inputs, derived site measurement
 | Grid carbon | The numerical snapshot includes the study's country-level grid emissions factors and diagnostic source flags. Factors use g CO₂/kWh. The solver reads the frozen factors for comparability. [Ember yearly electricity data](https://ember-energy.org/data/yearly-electricity-data/) |
 
 Copernicus DEM attribution: © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Processing in this repository produces slope fractions and retained site areas.
+
+## Gold v2 additions
+
+| Input | Provenance and use |
+| --- | --- |
+| Protected areas | UNEP-WCMC and IUCN, December 2026 release of the World Database on Protected Areas, [Protected Planet](https://www.protectedplanet.net/). Consult the [provider's terms](https://www.protectedplanet.net/en/legal) for use of the source data. The repository distributes derived site and parcel measurements only. The release archive, spatial index, geometries and protected-area feature records are excluded. |
+| Land cover | [JRC GLC2000](https://forobs.jrc.ec.europa.eu/data/products/glc2000/glc2000_v1_1_Tiff.zip). The annulus screen uses classes 1–18. |
+| Vegetation carbon | [World Bank data catalogue, Tier 1 carbon grid](https://datacatalogfiles.worldbank.org/ddh-published/0040227/1/DR0050099/c_1km_0.zip). The native integer values are divided by 100 to give t C/ha. |
+| Soil carbon | [ISRIC SoilGrids 0–30 cm organic carbon stock](https://files.isric.org/soilgrids/latest/data_aggregated/1000m/ocs/ocs_0-30cm_mean_1000.tif). The land conversion scenario releases one quarter of this stock. |
+| Ecological zones | [FAO Global Ecological Zones 2010](https://storage.googleapis.com/fao-maps-catalog-data/uuid/2fb209d0-fd34-4e5e-a3d8-a13c241eb61b/resources/gez2010.zip). Used for neighbourhood weights and diagnostics. |
+| Field observations | British Geological Survey Open Report OR/21/016, Table 16, Glasgow borehole measurements. Only the numerical test fields and grouping required by the comparison are supplied. |
+| Maps and diagrams | Public-domain [Natural Earth 1:50m country boundaries](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/) with selected attributes. Terrain insets, diagrams and visual reference series come from the study's plotting materials. |
+| Weather | 2023–2024 mine-grid inputs extend the 2025 weather series. The held-out weather records are stored by site. The four-field, 1,242-cell climate experiment is supplied as a derived table with a separate rebuild script. |
+
+See [UPSTREAM.md](UPSTREAM.md) for the original-data requirements. All standard calculations and figure exports run offline. The code does not fetch protected-area data or grant redistribution rights to third-party source products.

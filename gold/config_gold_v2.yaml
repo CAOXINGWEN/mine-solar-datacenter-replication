@@ -1,0 +1,230 @@
+baseline_id: gold_v2_symmetric
+land_and_spatial:
+  usable_land_fraction_eta: 0.65
+  eta_sensitivity_grid:
+  - 0.5
+  - 0.65
+  - 1.0
+  dem_slope_threshold_deg: 15.0
+  active_mine_buffer_km: 1.0
+  solar_ghi_min_kwh_m2_day: 3.0
+  corridor_hv_max_km: 30.0
+  corridor_fibre_max_km: 300.0
+  corridor_primary_source: Exp+DC
+  wdpa_screening:
+    enabled: true
+    buffers_km:
+    - 0.0
+    - 1.0
+    - 5.0
+    strict_iucn_categories:
+    - Ia
+    - Ib
+    - II
+    - III
+    - IV
+    all_wdpa_categories:
+    - Ia
+    - Ib
+    - II
+    - III
+    - IV
+    - V
+    - VI
+    - Not Reported
+    - Not Applicable
+    - Not Assigned
+    primary_mode: audit_and_exclude_direct_overlap
+power_and_storage:
+  electrical_loss_fraction: 0.04
+  grid_import_cap_mw: 60.0
+  grid_cap_sensitivity_mw:
+  - 30
+  - 60
+  - 100
+  - 200
+  - null
+  it_utilization_profile: alibaba_gpu_v2020
+  target_green_share_alpha: 0.7
+  storage_policy_primary: flex_0_48h
+  storage_duration_candidates_h:
+  - 0
+  - 2
+  - 4
+  - 6
+  - 8
+  - 10
+  - 12
+  - 16
+  - 20
+  - 24
+  - 32
+  - 48
+  storage_policy_si_comparison: fixed_8h
+  bess_roundtrip_efficiency: 0.85
+  bess_grid_charging_allowed: false
+  pv_ratio_grid_mode: fine_837pt
+thermal_and_cooling:
+  coolant_supply_temp_c: 35.0
+  chiller_cop_max: 7.5
+  chiller_cop_min: 2.0
+  dry_cooler_approach_k: 4.0
+  loop_delta_t_k: 6.0
+  dry_cooler_mode: linear_6K_precool_ramp
+  cooling_redundancy_primary: symmetric_N_plus_1
+  cooling_redundancy_si_sensitivity:
+  - symmetric_2N
+  evaporation_coeff_sensitivity:
+  - 0.8
+  - 1.0
+  - 1.2
+economics:
+  currency_year: 2024
+  currency_unit_standard: US$
+  economic_capacity_metric_primary: E_cost
+  economic_metric_si_only: E_max
+  greenfield_land_price_multipliers:
+  - 2.0
+  - 1.0
+  - 0.5
+  - 0.25
+  rural_flat_land_price_usd_per_ha: 20000.0
+  mine_acquisition_remediation_sensitivity_usd_per_ha:
+  - 0
+  - 25000
+  - 50000
+  - 100000
+carbon_and_iea:
+  iea_report_version: IEA_2026
+  iea_growth_denominator_twh_yr: 465.0
+  evaluation_horizon_yr: 25
+  grid_decarb_rate_base: 0.03
+  pv_degradation_rate_yr: 0.005
+  carbon_comparability_primary: strict_le_60mw_positive_only
+  carbon_full_portfolio_report_in_si: true
+  luc_carbon_method: biome_stratified_or_spawn_soilgrids
+scan:
+  alphas:
+  - 0.5
+  - 0.6
+  - 0.7
+  - 0.8
+  - 0.9
+  supply_c:
+  - 28
+  - 30
+  - 35
+  - 40
+  slopes_deg:
+  - 5
+  - 10
+  - 15
+  alpha_zoom:
+  - 0.8
+  - 0.805
+  - 0.81
+  - 0.815
+  - 0.82
+  - 0.825
+  - 0.83
+  - 0.835
+  - 0.84
+  - 0.845
+  - 0.85
+  - 0.855
+  - 0.86
+  - 0.865
+  - 0.87
+  - 0.875
+  - 0.88
+  - 0.885
+  - 0.89
+  - 0.895
+  - 0.9
+  utilisation_sensitivity:
+  - 0.75
+  - 0.85
+  grid_decarbonisation_rates:
+  - 0
+  - 0.03
+  - 0.07
+  - 0.12
+  line_sinuosity:
+  - 1
+  - 1.3
+  - 1.6
+  - 2
+  demand_charge_multipliers:
+  - 0
+  - 1
+  - 2
+  pv_degradation_rates:
+  - 0
+  - 0.005
+  life_years:
+  - 10
+  - 15
+  - 25
+technical:
+  weather_year: 2025
+  years_hydro:
+  - 2005
+  - 2006
+  - 2007
+  - 2008
+  - 2009
+  - 2010
+  - 2011
+  - 2012
+  - 2013
+  - 2014
+  - 2015
+  - 2016
+  - 2017
+  - 2018
+  - 2019
+  - 2020
+  - 2021
+  - 2022
+  - 2023
+  years_robust:
+  - 2005
+  - 2006
+  - 2007
+  - 2008
+  - 2009
+  - 2010
+  - 2011
+  - 2012
+  - 2013
+  - 2014
+  - 2015
+  - 2016
+  - 2017
+  - 2018
+  - 2019
+  prototype_it_mw: 10
+  m1_redundancy_factor: 1.2
+  m2_full_dry_factor: 1.0
+  ramp_width_k: 6.0
+  fan_fraction: 0.03
+  pump_fraction: 0.022
+  carnot_fraction: 0.45
+  pv_mwp_per_ha: 0.5
+  evap_coeffs:
+  - 3.5
+  - 2.0
+  - 1.1
+  lake_depth_m: 12.0
+  lake_flow_m3s: 0.015
+  lake_warm_max_k: 3.0
+  withdrawal_chemistry_fraction: 0.025
+  water_usd_m3: 1.0
+  natural_deficit_definition: natural evaporation minus direct precipitation (signed
+    volume), no assumed catchment runoff
+  workers: 4
+  max_process_as_gib: 8
+  dry_sizing_basis: 10 MW times peak unit facility load, consistent with archived
+    asset-cost convention
+  carbon_comparability: positive IT nameplate <=60 MW per WP5; also report the stricter
+    all-grid hourly facility peak separately

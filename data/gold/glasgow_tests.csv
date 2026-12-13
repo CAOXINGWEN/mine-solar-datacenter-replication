@@ -1,0 +1,10 @@
+id,formation,flow_l_s,drawdown_m,specific_capacity_l_s_m,pre_c,end_c,use
+GGA01,mine,20.00,1.340,14.924,11.95,11.87,initial water temperature
+GGA04,mine,14.80,18.218,0.812,12.07,12.32,initial water temperature
+GGA07,mine,,2.262,,11.63,11.81,initial water temperature
+GGA05,mine,20.00,0.328,61.057,12.13,12.27,initial water temperature
+GGA08,mine,,0.733,,11.92,12.11,initial water temperature
+GGA03r,reference,,,,11.79,11.9,background comparison
+GGB05,reference,4.30,2.334,1.843,11.56,11.6,background comparison
+GGA06r,reference,,,,11.42,11.36,background comparison
+GGA09r,reference,,,,11.48,11.3,background comparison
